@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated": "2026-12-05T06:12:33.779536-05:00",
-    "date_display": "December 5, 2026",
+    "updated": "2026-12-06T05:55:05.453725-05:00",
+    "date_display": "December 6, 2026",
     "data_health": {
-      "espn_ok": 41,
+      "espn_ok": 43,
       "espn_failed": 0,
       "espn_via_mirror": 0,
       "espn_failed_urls": [],
@@ -20,35 +20,48 @@
       "full_name": "Toronto Maple Leafs",
       "league": "NHL",
       "record": "11-15",
-      "detail": "11th in Eastern Conference",
+      "detail": "12th in Eastern Conference",
       "lotl": {
         "label": "What's Going On With the Leafs",
-        "body": "A 2-1 defeat to Florida has left Toronto staring at the standings rather than the scoreboard. <strong>William Nylander's assurance from GM John Chayka that he won't be traded</strong> cuts through the latest noise, but it does not erase the slump that made the rumours believable. At 11-15, with 26 points and 11th place in the Eastern Conference, the Maple Leafs are 13 games behind and have lost four of their last six. That is not contender form. Gavin McKenna remains the brighter thread: his five-game point streak survived Thursday's loss, though he missed Friday's practice after taking a heavy hit and his status is unclear. Nylander needs a response, not reassurance. <strong>Tonight in Carolina, at 7 p.m. ET, Toronto must prove this season is still salvageable - and first determine whether McKenna can play.</strong>",
-        "updated": "Updated December 5, 2026"
+        "body": "The Leafs keep finding ways to lose games they nearly steal. <strong>Saturday's 4-3 overtime defeat to the NHL-best Hurricanes, settled by Shayne Gostisbehere's power-play one-timer at 1:49, left Toronto with another bitter lesson</strong> - close is not the same as good enough. The loss extended the club's skid to two and dropped the Leafs to 11-15, 12th in the Eastern Conference with 27 points, already 14 games behind. Worse, rookie Gavin McKenna missed his first game because of an upper-body injury; he is day-to-day, though Jim Hiller remains optimistic he will return next week. Toronto has lost four of its past five, and the margin for decorative moral victories has vanished. <strong>Wednesday's visit to Dallas at 7:30 p.m. ET on Prime Video is the next test: watch whether McKenna returns, and whether the Leafs can turn competitive hockey into points.</strong>",
+        "updated": "Updated December 6, 2026"
       },
       "key_numbers": [
         {
           "number": "11-15",
           "label": "Season Record",
-          "note": "11th in Eastern Conference"
+          "note": "12th in Eastern Conference"
         },
         {
-          "number": "26",
+          "number": "27",
           "label": "Points",
-          "note": "11th in Eastern Conference"
+          "note": "12th in Eastern Conference"
         },
         {
-          "number": "L1",
+          "number": "L2",
           "label": "Streak",
           "note": "Current streak"
         },
         {
-          "number": "13",
+          "number": "14",
           "label": "Points Back",
-          "note": "11th in Eastern Conference"
+          "note": "12th in Eastern Conference"
         }
       ],
       "recent_results": [
+        {
+          "date": "Dec 5",
+          "result": "L",
+          "team_score": 3,
+          "opp_name": "Hurricanes",
+          "opp_score": 4,
+          "opp_logo": "car",
+          "league": "nhl",
+          "game_date": "2026-12-05",
+          "game_ts": "2026-12-06T00:00Z",
+          "game_id": "401892866",
+          "season_type": 2
+        },
         {
           "date": "Dec 3",
           "result": "L",
@@ -87,19 +100,6 @@
           "game_ts": "2026-11-29T00:00Z",
           "game_id": "401892815",
           "season_type": 2
-        },
-        {
-          "date": "Nov 27",
-          "result": "W",
-          "team_score": 3,
-          "opp_name": "Bruins",
-          "opp_score": 1,
-          "opp_logo": "bos",
-          "league": "nhl",
-          "game_date": "2026-11-27",
-          "game_ts": "2026-11-27T18:00Z",
-          "game_id": "401892795",
-          "season_type": 2
         }
       ],
       "last_game_highlights": {
@@ -115,42 +115,42 @@
         {
           "source": "ESPN",
           "source_class": "espn",
-          "headline": "Leafs fell to Panthers 2-1",
-          "dek": "The loss ended Toronto's four-game streak with at least one point, leaving the Leafs at 11-15 and near the bottom of the Eastern Conference. With Carolina, the conference's top team, next on the schedule, the margin for another slip is narrowing.",
-          "date": "Dec 3",
-          "link": "https://www.espn.com/nhl/recap?gameId=401892843"
+          "headline": "Leafs fell to Hurricanes 4-3",
+          "dek": "Toronto pushed Carolina to overtime but surrendered the deciding power-play goal 1:49 into the extra period, extending a difficult stretch for a team sitting 12th in the Eastern Conference. The defeat leaves the Leafs at 11-15 and underscores how little margin they have as they",
+          "date": "Dec 5",
+          "link": "https://www.espn.com/nhl/recap?gameId=401892866"
         },
         {
           "source": "The Athletic",
           "source_class": "athletic",
-          "headline": "Maple Leafs GM John Chayka tells William Nylander he won't be traded",
-          "dek": "The reassurance comes as Toronto slides toward the bottom of the Eastern Conference, with an 11-15 record and a 3-8-2 November. Nylander remains second on the team with 25 points, but his 12-game goal drought makes his production central to whether the Leafs can reverse course.",
-          "date": "December 4, 2026",
-          "link": "https://www.nytimes.com/athletic/7836952/2026/12/04/maple-leafs-john-chayka-william-nylander/"
-        },
-        {
-          "source": "Toronto Sun",
-          "source_class": "web",
-          "headline": "'I don't want to be traded': William Nylander sends clear message about Maple Leafs future",
-          "dek": "Toronto's 11-15 record and 11th-place standing have intensified scrutiny around every lineup decision and roster rumor. Nylander has gone 12 games without a goal during the team's broader slump, making his effort to stay a meaningful vote of confidence as the Leafs try to",
-          "date": "December 4, 2026",
-          "link": "https://torontosun.com/sports/hockey/nhl/toronto-maple-leafs/dont-want-traded-william-nylander-sends-message"
-        },
-        {
-          "source": "Daily Faceoff",
-          "source_class": "web",
-          "headline": "'I don't want to be traded either': Leafs' Nylander gets assurance team isn't shopping him",
-          "dek": "Toronto's 11-15 start and Nylander's 12-game goal drought have intensified scrutiny around a team searching for answers. The public reassurance keeps its top winger in place, but the pressure now shifts to getting the 30-year-old back on track.",
-          "date": "December 4, 2026",
-          "link": "https://www.dailyfaceoff.com/news/i-dont-want-to-be-traded-either-leafs-nylander-gets-assurance-team-isnt-shopping-him"
+          "headline": "Maple Leafs after 30: How Gavin McKenna's game has started to evolve",
+          "dek": "Through 30 games, McKenna has grown from an intriguing rookie into one of Toronto's few consistent bright spots, with 19 points and a five-game scoring streak. His improved puck recovery, defensive results and power-play involvement matter even more for a 12th-place team",
+          "date": "December 5, 2026",
+          "link": "https://www.nytimes.com/athletic/7836889/2026/12/05/maple-leafs-gavin-mckenna-game-nhl/"
         },
         {
           "source": "The Globe and Mail",
           "source_class": "web",
-          "headline": "Panthers get the best of former goalie Bobrovsky, Maple Leafs in 2-1 win",
-          "dek": "Toronto's 2-1 loss ended a four-game streak with at least one point, leaving the 11-15 Leafs 11th in the Eastern Conference. Bobrovsky stopped 22 shots against his former club, but Seth Jones' second-period goal stood as the difference in a game Toronto could not equalize.",
-          "date": "December 4, 2026",
-          "link": "https://www.theglobeandmail.com/sports/hockey/article-panthers-get-the-best-of-former-goalie-bobrovsky-maple-leafs-in-2-1/"
+          "headline": "Gostisbehere scores power-play winner in OT to lift Hurricanes over Maple Leafs",
+          "dek": "Toronto fell to 11-15 and remains 12th in the Eastern Conference after surrendering the extra point on a late three-on-three penalty. Carolina's victory also gave Rod Brind'Amour his 400th career win, reaching the milestone faster than any coach in NHL history.",
+          "date": "December 6, 2026",
+          "link": "https://www.theglobeandmail.com/sports/hockey/article-toronto-maple-leafs-carolina-hurricanes-shayne-gostisbehere-ot-winner/"
+        },
+        {
+          "source": "Toronto Sun",
+          "source_class": "web",
+          "headline": "Stolarz shines, Maple Leafs put up fight against Hurricanes before losing in overtime",
+          "dek": "Anthony Stolarz's 35-save performance kept Toronto within reach against one of the East's top teams, but the Leafs still surrendered the extra point after holding three separate ties. At 11-15, another narrow defeat leaves little margin for error as Toronto tries to climb from",
+          "date": "December 6, 2026",
+          "link": "https://torontosun.com/sports/hockey/nhl/toronto-maple-leafs/maple-leafs-put-up-fight-against-hurricanes-before-losing-in-overtime"
+        },
+        {
+          "source": "Daily Faceoff",
+          "source_class": "web",
+          "headline": "Hurricanes' Brind'Amour becomes fastest NHL coach to reach 400 wins",
+          "dek": "Toronto dropped a 4-3 overtime decision in Carolina, extending its slide to two games and leaving the Maple Leafs at 11-15. Shayne Gostisbehere's power-play winner gave Rod Brind'Amour his record-setting 400th victory in 645 games, while Toronto remains 12th in the Eastern",
+          "date": "December 6, 2026",
+          "link": "https://www.dailyfaceoff.com/news/carolina-hurricanes-rod-brindamour-fastest-coach-nhl-history-400-wins"
         }
       ],
       "standings": {
@@ -174,10 +174,10 @@
                 "league": "nhl",
                 "you": false,
                 "vals": [
-                  "18",
+                  "19",
                   "9",
                   "3",
-                  "39"
+                  "41"
                 ]
               },
               {
@@ -187,7 +187,7 @@
                 "you": false,
                 "vals": [
                   "17",
-                  "9",
+                  "10",
                   "3",
                   "37"
                 ]
@@ -199,7 +199,7 @@
                 "you": false,
                 "vals": [
                   "17",
-                  "8",
+                  "9",
                   "2",
                   "36"
                 ]
@@ -210,10 +210,10 @@
                 "league": "nhl",
                 "you": false,
                 "vals": [
-                  "16",
+                  "17",
                   "10",
                   "1",
-                  "33"
+                  "35"
                 ]
               },
               {
@@ -222,10 +222,10 @@
                 "league": "nhl",
                 "you": false,
                 "vals": [
-                  "14",
+                  "15",
                   "10",
                   "5",
-                  "33"
+                  "35"
                 ]
               },
               {
@@ -248,8 +248,8 @@
                 "vals": [
                   "11",
                   "15",
-                  "4",
-                  "26"
+                  "5",
+                  "27"
                 ]
               },
               {
@@ -259,7 +259,7 @@
                 "you": false,
                 "vals": [
                   "10",
-                  "15",
+                  "16",
                   "3",
                   "23"
                 ]
@@ -284,10 +284,10 @@
                 "you": false,
                 "seed": "A1",
                 "vals": [
-                  "18",
+                  "19",
                   "9",
                   "3",
-                  "39"
+                  "41"
                 ]
               },
               {
@@ -298,7 +298,7 @@
                 "seed": "A2",
                 "vals": [
                   "17",
-                  "9",
+                  "10",
                   "3",
                   "37"
                 ]
@@ -311,7 +311,7 @@
                 "seed": "A3",
                 "vals": [
                   "17",
-                  "8",
+                  "9",
                   "2",
                   "36"
                 ]
@@ -323,10 +323,10 @@
                 "you": false,
                 "seed": "M1",
                 "vals": [
-                  "21",
+                  "22",
                   "4",
                   "3",
-                  "45"
+                  "47"
                 ]
               },
               {
@@ -336,10 +336,10 @@
                 "you": false,
                 "seed": "M2",
                 "vals": [
-                  "21",
+                  "22",
                   "8",
                   "0",
-                  "42"
+                  "44"
                 ]
               },
               {
@@ -362,10 +362,10 @@
                 "you": false,
                 "seed": "WC1",
                 "vals": [
-                  "16",
+                  "17",
                   "10",
                   "1",
-                  "33"
+                  "35"
                 ]
               },
               {
@@ -375,10 +375,24 @@
                 "you": false,
                 "seed": "WC2",
                 "vals": [
-                  "14",
+                  "15",
                   "10",
                   "5",
-                  "33"
+                  "35"
+                ]
+              },
+              {
+                "team": "NY Rangers",
+                "logo": "nyr",
+                "league": "nhl",
+                "you": false,
+                "seed": "",
+                "seed_style": "faint",
+                "vals": [
+                  "15",
+                  "12",
+                  "2",
+                  "32"
                 ]
               },
               {
@@ -396,17 +410,17 @@
                 ]
               },
               {
-                "team": "NY Rangers",
-                "logo": "nyr",
+                "team": "Capitals",
+                "logo": "wsh",
                 "league": "nhl",
                 "you": false,
                 "seed": "",
                 "seed_style": "faint",
                 "vals": [
-                  "15",
-                  "12",
-                  "1",
-                  "31"
+                  "14",
+                  "13",
+                  "0",
+                  "28"
                 ]
               },
               {
@@ -419,22 +433,8 @@
                 "vals": [
                   "11",
                   "15",
-                  "4",
-                  "26"
-                ]
-              },
-              {
-                "team": "Capitals",
-                "logo": "wsh",
-                "league": "nhl",
-                "you": false,
-                "seed": "",
-                "seed_style": "faint",
-                "vals": [
-                  "13",
-                  "13",
-                  "0",
-                  "26"
+                  "5",
+                  "27"
                 ]
               },
               {
@@ -446,9 +446,23 @@
                 "seed_style": "faint",
                 "vals": [
                   "10",
-                  "15",
+                  "16",
                   "6",
                   "26"
+                ]
+              },
+              {
+                "team": "Blue Jackets",
+                "logo": "cbj",
+                "league": "nhl",
+                "you": false,
+                "seed": "",
+                "seed_style": "faint",
+                "vals": [
+                  "12",
+                  "14",
+                  "1",
+                  "25"
                 ]
               },
               {
@@ -460,22 +474,8 @@
                 "seed_style": "faint",
                 "vals": [
                   "10",
-                  "15",
+                  "16",
                   "3",
-                  "23"
-                ]
-              },
-              {
-                "team": "Blue Jackets",
-                "logo": "cbj",
-                "league": "nhl",
-                "you": false,
-                "seed": "",
-                "seed_style": "faint",
-                "vals": [
-                  "11",
-                  "14",
-                  "1",
                   "23"
                 ]
               },
@@ -488,7 +488,7 @@
                 "seed_style": "faint",
                 "vals": [
                   "10",
-                  "16",
+                  "17",
                   "2",
                   "22"
                 ]
@@ -528,8 +528,8 @@
       "detail": "2nd in AL East",
       "lotl": {
         "label": "What's Going On With the Jays",
-        "body": "The Blue Jays' offseason has stopped being a quiet accounting exercise and started looking like a declaration of intent. <strong>Adrian Morejon's five-year, $115 million contract</strong> gives Toronto the largest deal ever awarded to a major-league reliever, a blunt answer to an attack that needs more force and fewer excuses. Jazz Chisholm Jr. is also aboard on a deal guaranteeing $20 million, while Kaima Taira adds another intriguing piece before the winter's biggest decisions arrive. The 2026 season is over at 60-102, with 2.0 points and an \"e\" clinch mark - numbers that explain why president Mark Shapiro cannot confuse activity with repair. Davis Schneider's reflections on leaving for Detroit sharpen the human cost of roster churn; his Toronto story is finished, but the club's next one is being written now. <strong>Watch the roster after the lockout: camp battles, bullpen roles and whether Toronto's spending finally becomes a coherent plan before opening at Yankee Stadium on March 25.</strong>",
-        "updated": "Updated December 5, 2026"
+        "body": "The offseason has stopped being a quiet accounting exercise and become a referendum on Toronto's nerve. <strong>Adrián Morejón's five-year, $115 million contract, with $5 million deferred through 2041, is the latest and loudest bet</strong> - a record price for a reliever, and a declaration that the bullpen will no longer be treated as spare parts. Carson Seymour's arrival from San Francisco adds another right-handed option, though his viral shirtless dance and broadside at billionaire owners have made him a headline before throwing a pitch in blue. Davis Schneider's departure, meanwhile, leaves a useful question about lineup depth and organizational patience. The final record was -2.0, but that number belongs to the archive, not the blueprint. With the lockout interrupting baseball's usual rhythm, Toronto's roster is taking shape through contracts and courage. <strong>Watch the next camp for bullpen roles, Schneider's replacement, and whether Morejón can justify the money before Opening Day at Yankee Stadium on March 25.</strong>",
+        "updated": "Updated December 6, 2026"
       },
       "key_numbers": [
         {
@@ -554,26 +554,26 @@
       },
       "the_latest": [
         {
-          "source": "Sportsnet",
-          "source_class": "sportsnet",
-          "headline": "Davis Schneider reflects on Blue Jays tenure, World Series run",
-          "dek": "Schneider's departure puts a personal frame on how much the Blue Jays' 2025 breakthrough season still resonates, even after the roster began to turn over. His Game 5 home run against the Dodgers became one of the defining moments of Toronto's first World Series appearance since",
-          "date": "December 4, 2026",
-          "link": "https://www.sportsnet.ca/mlb/article/davis-schneider-reflects-on-blue-jays-tenure-world-series-run/"
-        },
-        {
           "source": "Toronto Sun",
           "source_class": "web",
           "headline": "New Jay Carson Seymour goes viral with shirtless dance, trashes billionaire MLB owners",
-          "dek": "Seymour's exuberant reaction to joining Toronto has made him an instant online curiosity just as baseball's lockout replaces the usual Hot Stove conversation. His pointed criticism of owners also places the new Blue Jays right-hander at the center of the labor fight, not merely",
+          "dek": "Seymour's viral arrival comes days after Toronto acquired the right-hander from San Francisco, adding a flexible bullpen and rotation option after he posted a 4.55 ERA in 25 appearances. His labor-focused criticism also lands during MLB's lockout, giving the low-profile",
           "date": "December 4, 2026",
           "link": "https://torontosun.com/sports/baseball/toronto-blue-jays/carson-seymour-viral-shirtless-trade-celebration"
+        },
+        {
+          "source": "Sportsnet",
+          "source_class": "sportsnet",
+          "headline": "Davis Schneider reflects on Blue Jays tenure, World Series run",
+          "dek": "Schneider's reflection arrives as Toronto's 2025 World Series roster continues to disperse, with the utility player now joining Detroit after the Blue Jays declined to offer him a contract. His departure closes the book on a fan-favorite tenure shaped by his emergence in Toronto",
+          "date": "December 4, 2026",
+          "link": "https://www.sportsnet.ca/mlb/article/davis-schneider-reflects-on-blue-jays-tenure-world-series-run/"
         },
         {
           "source": "The Athletic",
           "source_class": "athletic",
           "headline": "After busy November, Blue Jays still have work to do after the lockout ends",
-          "dek": "Toronto spent more than $200 million on Kaima Taira, Adrian Morejon and Jazz Chisholm Jr. before the lockout froze transactions. The roster now has added rotation, bullpen and infield firepower, but an outfield need and another lineup bat remain unresolved until baseball's work",
+          "dek": "Toronto added significant pitching and improved second base with Kaima Taira, Adrian Morejon and Jazz Chisholm Jr., raising the floor after a 79-83 season. Once the lockout ends, the priority shifts to finding a right-handed power bat for an offense that ranked last in MLB.",
           "date": "December 2, 2026",
           "link": "https://www.nytimes.com/athletic/7828622/2026/12/02/blue-jays-roster-status-lockout/"
         },
@@ -581,7 +581,7 @@
           "source": "The Globe and Mail",
           "source_class": "web",
           "headline": "Blue Jays spend big as clock ticks down to MLB labour dispute",
-          "dek": "Toronto added more than US$200 million in talent before MLB's Dec. 2 lockout froze transactions, raising the stakes of its aggressive offseason plan. With owners and players at an impasse over a new collective bargaining agreement, those signings could shape the roster long",
+          "dek": "Toronto committed a reported $229.5 million to Jazz Chisholm Jr., Kaima Taira and Adrian Morejon, the largest offseason outlay in the AL East before the lockout. With MLB's labour standoff threatening to freeze further roster moves, these additions may define the club's attempt",
           "date": "December 1, 2026",
           "link": "https://www.theglobeandmail.com/sports/baseball/article-blue-jays-spend-big-as-clock-ticks-down-to-mlb-labour-dispute/"
         },
@@ -589,7 +589,7 @@
           "source": "CBS Sports",
           "source_class": "web",
           "headline": "Adrian Morejon signs with Blue Jays: Toronto adds top reliever on five-year, $115 million deal",
-          "dek": "Morejon gives Toronto a proven late-inning weapon after striking out 107 in 86 innings and posting a 2.86 ERA for San Diego in 2026. The record contract signals an aggressive offseason investment in the bullpen, with the left-hander expected to anchor high-leverage situations",
+          "dek": "Toronto is betting heavily on Morejon to stabilize a bullpen that must help reverse a 79-83 season and restore postseason expectations. The record-setting investment also signals an aggressive offseason, with the 27-year-old lefty bringing a 2.58 ERA across his past three",
           "date": "November 30, 2026",
           "link": "https://www.cbssports.com/mlb/news/adrian-morejon-blue-jays-free-agency-contract/"
         }
@@ -703,8 +703,8 @@
       "detail": "4th in Atlantic Division",
       "lotl": {
         "label": "What's Going On With the Raptors",
-        "body": "The Raptors are losing ground, but the cavalry may finally be moving. <strong>Wednesday's 120-109 loss to San Antonio extended Toronto's skid to two games</strong>, dropping a short-handed club to 8-13 and fourth in the Atlantic, already 8.5 games back. Allen Graves and Jamal Shead did everything a depleted roster could ask - 25 points from Graves, 23 from Shead - yet the Spurs still broke through. That is the honest shape of this season: promising young legs, too many missing veterans, and no margin for defensive lapses. The encouraging turn came Friday, when Shams Charania reported Kawhi Leonard has been cleared for live contact and scrimmaging after his knee trouble, with a December return now in view. RJ Barrett is also ramping up, while Immanuel Quickley and Collin Murray-Boyles remain sidelined. <strong>Monday's 7:30 p.m. meeting with Charlotte will test whether Graves has earned a starting job - and whether Leonard's return is truly near.</strong>",
-        "updated": "Updated December 5, 2026"
+        "body": "A short-handed Toronto team got punched in the mouth, and the calendar offered no mercy. <strong>The Raptors' 120-109 loss to San Antonio extended their skid to two games</strong>, dropping them to 8-13 and fourth in the Atlantic, already 8.5 games out of the division lead. Jamal Shead supplied 23 points and nine assists in the defeat, but that is emergency power, not a sustainable offensive plan. Help is finally approaching: Scottie Barnes, Immanuel Quickley and Collin Murray-Boyles are expected back Monday, while RJ Barrett is practicing and \"coming closer\" after his hamstring strain - though he still has hurdles left. Kawhi Leonard remains out with a knee issue, and Toronto has sensibly poured cold water on any imminent return. <strong>Monday's 7:30 p.m. meeting with Charlotte is a test of whether returning bodies can steady a season wobbling toward irrelevance.</strong>",
+        "updated": "Updated December 6, 2026"
       },
       "key_numbers": [
         {
@@ -796,23 +796,23 @@
           "source": "ESPN",
           "source_class": "espn",
           "headline": "Raptors fell to Spurs 120-109",
-          "dek": "Toronto dropped to 8-13 and has lost two straight, with the latest defeat extending a 3-7 slide over its last 10 games. Allen Graves and Jamal Shead each set career highs, but Victor Wembanyama's 34 points and Dylan Harper's 31 led San Antonio past the short-handed Raptors.",
+          "dek": "The loss dropped Toronto to 8-13 and extended its skid to two games, leaving little margin in a tightly packed Atlantic Division. The Raptors now sit fourth in the division but trail the conference's playoff picture by a significant gap, making a quick response essential.",
           "date": "Dec 2",
           "link": "https://www.espn.com/nba/recap?gameId=401910088"
         },
         {
           "source": "Sportsnet",
           "source_class": "sportsnet",
-          "headline": "'Ramping up': ESPN's Charania gives update on Raptors' Leonard",
-          "dek": "Kawhi Leonard has been cleared for live contact, scrimmaging and play, with optimism he can return sometime in December after missing since Oct. 23. At 8-13 and fourth in the Atlantic, Toronto could use its star forward's return to steady a season that has started to slip.",
-          "date": "December 4, 2026",
-          "link": "https://www.sportsnet.ca/nba/video/ramping-up-espns-charania-gives-update-on-raptors-leonard/"
+          "headline": "Raptors benefitting from lighter stretch amid injury woes",
+          "dek": "Toronto's manageable schedule offers a chance to stabilize an 8-13 season, but the opportunity comes while Kawhi Leonard, RJ Barrett and other contributors remain sidelined. With Charlotte next, the Raptors need wins now to stay within reach of the Atlantic pack before a tougher",
+          "date": "December 5, 2026",
+          "link": "https://www.sportsnet.ca/nba/article/raptors-benefitting-from-lighter-stretch-amid-injury-woes/"
         },
         {
           "source": "The Globe and Mail",
           "source_class": "web",
           "headline": "Time ticks on the reeling Raptors' ramp-up-for-spring plan",
-          "dek": "At 8-13 and fourth in the Atlantic, Toronto has little margin for delay as its ambitious season slips toward irrelevance. Kawhi Leonard's knee recovery remains central to the turnaround, but the Raptors must gain ground before spring arrives.",
+          "dek": "At 8-13 and riding a two-game skid, Toronto is already 8.5 games behind Atlantic-leading Philadelphia, leaving little room for a slow build. Kawhi Leonard has played only twice, while RJ Barrett and several rotation pieces remain sidelined, making health and immediate traction",
           "date": "December 3, 2026",
           "link": "https://www.theglobeandmail.com/sports/basketball/article-toronto-raptors-kawhi-leonard-losses-missed-games/"
         },
@@ -820,7 +820,7 @@
           "source": "CBS Sports",
           "source_class": "web",
           "headline": "Raptors' Darko Rajaković fined $25K for criticizing refs after loss to Rockets: 'I think this is complete BS'",
-          "dek": "The $25,000 penalty adds league-wide consequence to Rajaković's protest after Houston attempted 39 free throws to Toronto's 14 in a five-point loss. With the Raptors at 8-13 and fourth in the Atlantic, the dispute underscores how narrow their margin for error has become.",
+          "dek": "The $25,000 penalty adds consequence to Toronto's frustration after Houston reached the line 39 times compared with the Raptors' 14 in a five-point loss. At 8-13 and fourth in the Atlantic, the team cannot afford for a narrow defeat to overshadow its broader need for consistency.",
           "date": "December 2, 2026",
           "link": "https://www.cbssports.com/nba/news/raptors-coach-darko-rajakovic-officials-rockets/"
         },
@@ -828,7 +828,7 @@
           "source": "The Athletic",
           "source_class": "athletic",
           "headline": "Darko Rajaković criticizes officials, says Raptors played 'five versus eight' vs. Rockets",
-          "dek": "Toronto's 119-114 loss to Houston exposed a 25-39 free-throw disparity, with Scottie Barnes scoring 39 points while attempting only three foul shots. Rajaković's public rebuke now carries added weight as the 8-13 Raptors try to steady a season that has them fourth in the",
+          "dek": "Toronto fell 119-114 in Houston despite Scottie Barnes scoring 39 points, with the Raptors attempting 14 free throws to the Rockets' 39. The loss extended Toronto's skid to two games and left the 8-13 team clinging to fourth place in the Atlantic Division.",
           "date": "December 2, 2026",
           "link": "https://www.nytimes.com/athletic/7830013/2026/12/02/darko-rajakovic-criticizes-officials-says-raptors-played-five-against-eight-vs-rockets/"
         }
@@ -862,8 +862,8 @@
                 "seed": "1"
               },
               {
-                "team": "Pistons",
-                "logo": "det",
+                "team": "Heat",
+                "logo": "mia",
                 "league": "nba",
                 "you": false,
                 "vals": [
@@ -874,20 +874,20 @@
                 "seed": "2"
               },
               {
-                "team": "Heat",
-                "logo": "mia",
+                "team": "Celtics",
+                "logo": "bos",
                 "league": "nba",
                 "you": false,
                 "vals": [
-                  "14",
-                  "7",
-                  ".667"
+                  "15",
+                  "8",
+                  ".652"
                 ],
                 "seed": "3"
               },
               {
-                "team": "Celtics",
-                "logo": "bos",
+                "team": "Pistons",
+                "logo": "det",
                 "league": "nba",
                 "you": false,
                 "vals": [
@@ -979,12 +979,12 @@
             "bracket": true,
             "rows": [
               {
-                "matchup": "(1) 76ers vs. (2) Pistons",
+                "matchup": "(1) 76ers vs. (2) Heat",
                 "series": "Sat Apr 18",
                 "you": false
               },
               {
-                "matchup": "(3) Heat vs. (4) Celtics",
+                "matchup": "(3) Celtics vs. (4) Pistons",
                 "series": "Sat Apr 18",
                 "you": false
               },
@@ -1033,8 +1033,8 @@
       "detail": "2nd in NFC East",
       "lotl": {
         "label": "What's Going On With the Commanders",
-        "body": "The Commanders have stopped merely surviving and started hunting. <strong>Washington's defense forced five turnovers in last Sunday's 27-17 victory over Arizona</strong>, the kind of violent, opportunistic performance that turns a middling season into a playoff chase. At 5-5-1, riding a three-game winning streak and sitting second in the NFC East - two games back - Washington finally has momentum worth trusting. But the bill is coming due at receiver: Antonio Williams, Luke McCaffrey, Amik Robertson and Ale Kaho are out Sunday, while Dyami Brown and Lucas Patrick remain questionable. Jayden Daniels is healthy, and that matters; now he must operate without much margin for error. This defense, despite losing Daron Payne, Johnny Newton and Leo Chenal for the season, has become the club's best postseason argument. <strong>Next comes Tennessee on Sunday at 1 p.m. ET - a road test of whether this surge is real or merely well-timed.</strong>",
-        "updated": "Updated December 5, 2026"
+        "body": "A three-game winning streak has turned Washington from an afterthought into the NFC East's most interesting pursuer. The latest jolt came Saturday: <strong>the Commanders activated wide receiver Dyami Brown from injured reserve</strong>, restoring a needed target after four games away, even as injuries have thinned the room around him. At 5-5-1, Washington sits second in the division, two games back, and the 27-17 victory over Arizona last Sunday confirmed that this surge is more than a one-week spark. Brown's return matters because the offense cannot keep asking its remaining receivers to carry every route and every defensive adjustment. The margin remains narrow, but the direction is unmistakable. <strong>Next comes Sunday's 1 p.m. visit to Tennessee, where Washington must extend its three-game run and prove this climb belongs in the playoff conversation.</strong>",
+        "updated": "Updated December 6, 2026"
       },
       "key_numbers": [
         {
@@ -1126,41 +1126,41 @@
           "source": "ESPN",
           "source_class": "espn",
           "headline": "Commanders beat Cardinals 27-17",
-          "dek": "The victory extended Washington's winning streak to three games and kept the Commanders firmly in the NFC East race at 5-5-1. With the Giants two games ahead, the result gives Washington valuable momentum entering the final stretch of the regular season.",
+          "dek": "The win moved Washington to 5-5-1 and extended its surge to four victories in five games since the bye. Sitting second in the NFC East, the Commanders are gaining ground in a division race that remains within reach.",
           "date": "Nov 29",
           "link": "https://www.espn.com/nfl/recap?gameId=401873092"
         },
         {
           "source": "CBS Sports",
           "source_class": "web",
-          "headline": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
-          "dek": "Washington enters Week 13 at 5-5-1 and second in the NFC East, with a chance to strengthen its playoff position against a 1-10 Titans team. The model favors Washington by 3.5 points, extending the team's recent surge of four wins in five games and four consecutive covers.",
-          "date": "December 4, 2026",
-          "link": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-spreads-lines-best-bets-for-week-13-2026/"
+          "headline": "Prisco's Week 13 NFL picks: Bears edge Jaguars in thriller, Commanders win close one vs. Titans",
+          "dek": "Washington enters Week 13 at 5-5-1 and second in the NFC East, making this road matchup a chance to strengthen its playoff position. Prisco's narrow projection reflects a team expected to handle a 1-10 Tennessee squad without overlooking a game that could shape the crowded",
+          "date": "December 6, 2026",
+          "link": "https://www.cbssports.com/nfl/news/priscos-week-13-nfl-picks-chiefs-top-rams-on-tnf-bears-over-jaguars-in-thriller/"
         },
         {
-          "source": "The Sporting News",
+          "source": "Yahoo Sports",
           "source_class": "web",
-          "headline": "Commanders' Dan Quinn hints at when Antonio Williams might return from knee surgery",
-          "dek": "Williams is ruled out Sunday after meniscus surgery, but Washington has not placed him on injured reserve, signaling a possible return within four weeks. That timeline matters with Terry McLaurin out for the season and the 5-5-1 Commanders fighting to hold second place in the",
-          "date": "December 4, 2026",
-          "link": "https://www.sportingnews.com/us/nfl/washington-commanders/news/commanders-dan-quinn-hint-when-antonio-williams-might-return/88c863abd531af56fad6dee2"
-        },
-        {
-          "source": "ESPN",
-          "source_class": "espn",
-          "headline": "Commanders focused on the run game this week",
-          "dek": "With Washington at 5-5-1 and trying to stay in the NFC East race, a stronger ground attack could steady an offense entering a pivotal stretch. The emphasis also fits Sunday's road matchup with Tennessee, where rain and 20-mph winds may make running and ball security especially",
-          "date": "December 4, 2026",
-          "link": "https://www.espn.com/video/clip/_/id/50686463/commanders-focused-run-game-week"
+          "headline": "Since Week 6 loss to 49ers, Commanders have surged",
+          "dek": "After falling to 1-4-1 following the Week 6 loss, Washington has gone 4-1 to climb back to 5-5-1 and second in the NFC East. With three straight wins and the division still within reach, the turnaround has transformed the Commanders from a fading team into a legitimate",
+          "date": "December 6, 2026",
+          "link": "https://sports.yahoo.com/nfl/articles/since-week-6-loss-49ers-035724839.html"
         },
         {
           "source": "The Athletic",
           "source_class": "athletic",
-          "headline": "The Commanders' defense, suddenly on the hunt, is Washington's best chance at the playoffs",
-          "dek": "At 5-5-1, Washington is within striking distance in the NFC East but still outside the playoff field, making every December game consequential. A defense that has generated 20 takeaways over the past nine games now has to sustain that pressure and keep the Commanders' postseason",
-          "date": "December 4, 2026",
-          "link": "https://www.nytimes.com/athletic/7834964/2026/12/04/commanders-defense-playoff-hunt-nfl/"
+          "headline": "Washington Commanders 2026 NFL Playoff Simulator",
+          "dek": "At 5-5-1, Washington sits second in the NFC East after winning three straight, keeping the division and wild-card races within reach. The simulator tests how much the Commanders' late-season surge can improve their playoff odds with five games remaining.",
+          "date": "December 5, 2026",
+          "link": "https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/washington-commanders-season-projections/"
+        },
+        {
+          "source": "ESPN",
+          "source_class": "espn",
+          "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+          "dek": "Washington will wear burgundy helmets, white jerseys and gold pants Sunday at Tennessee, its second straight road game in white. At 5-5-1 and second in the NFC East, the Commanders need a Week 13 win to stay in the division race while the uniform spotlight centers elsewhere.",
+          "date": "December 6, 2026",
+          "link": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
         }
       ],
       "standings": {
@@ -1255,71 +1255,69 @@
     }
   },
   "featured": {
-    "team": "commanders",
-    "kicker": "Washington Commanders - Regular Season",
-    "headline": "Washington Commanders 2026 NFL Playoff Simulator",
-    "dek": "Washington enters the simulator on a three-game winning streak but remains outside the NFC playoff field at 5-5-1. The scenarios show how much Sunday's trip to Tennessee matters, with a win potentially lifting Washington to eighth and a loss dropping it to 11th.",
-    "source": "The Athletic",
-    "link": "https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/washington-commanders-season-projections/",
-    "date": "December 5, 2026"
+    "team": "leafs",
+    "kicker": "Toronto Maple Leafs - Regular Season",
+    "headline": "Maple Leafs left conflicted after OT loss to NHL-best Hurricanes",
+    "dek": "Toronto earned a point against the NHL's best but let a 3-2 third-period lead slip away, extending a season-long pattern of costly overtime defeats. At 11-15, the Leafs remain 12th in the East and need to turn strong performances into wins before facing Dallas on Wednesday.",
+    "source": "Sportsnet",
+    "link": "https://www.sportsnet.ca/nhl/article/maple-leafs-left-conflicted-after-ot-loss-to-nhl-best-hurricanes/",
+    "date": "December 6, 2026"
   },
   "two_up": [
     {
-      "team": "leafs",
-      "kicker": "Toronto Maple Leafs - Regular Season",
-      "headline": "Maple Leafs' Nylander assured he won't be traded amid slump",
-      "dek": "Nylander's 12-game goal drought comes as Toronto has won just four of its past 17 games, leaving an 11-15 club little margin for another quiet night. The assurance removes trade uncertainty, but facing the 21-4-3 Hurricanes puts immediate pressure on the winger to turn stability",
-      "source": "Sportsnet",
-      "link": "https://www.sportsnet.ca/nhl/article/maple-leafs-nylander-assured-he-wont-be-traded-amid-slump/",
-      "date": "December 5, 2026"
+      "team": "commanders",
+      "kicker": "Washington Commanders - Regular Season",
+      "headline": "Since Week 6 loss to 49ers, Commanders have surged",
+      "dek": "After falling to 1-4-1 with the Week 6 loss, Washington has gone 4-1, beating the Eagles, Giants, Bengals and Cardinals. At 5-5-1 and second in the NFC East, the Commanders have turned a lost season into a credible playoff push.",
+      "source": "NBC Sports",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/since-monday-night-loss-to-49ers-commanders-have-surged",
+      "date": "December 6, 2026"
     },
     {
       "team": "jays",
       "kicker": "Toronto Blue Jays - Offseason",
       "headline": "Why Gaston, greatest manager in Blue Jays history, is worthy of HOF",
-      "dek": "Cito Gaston guided Toronto to consecutive World Series titles in 1992 and 1993, won 894 games and became the first Black manager to lead a club to a championship. The Hall of Fame discussion matters now because the 2027 Contemporary Baseball Era ballot will not include him,",
+      "dek": "Cito Gaston guided Toronto to consecutive World Series titles in 1992 and 1993, the defining achievement in franchise history and a landmark for Black managers in MLB. His 894 career wins and enduring influence give the Hall of Fame debate weight well beyond the Blue Jays'",
       "source": "MLB.com",
       "link": "https://www.mlb.com/bluejays/news/cito-gaston-hall-of-fame-case",
-      "date": "December 5, 2026"
+      "date": "December 6, 2026"
     }
   ],
   "extra_story": {
     "team": "raptors",
     "kicker": "Toronto Raptors - Regular Season",
-    "headline": "Should rookie sensation Allen Graves remain a starter when Raptors get healthy?",
-    "dek": "With Toronto sitting at 8-13, Allen Graves' production has become a genuine lineup question rather than a temporary injury-footnote. He is averaging 13.3 points, 6.5 rebounds and 1.8 steals in six starts, just as Kawhi Leonard and RJ Barrett near returns that could reshape the",
+    "headline": "Raptors pour cold water on imminent Kawhi Leonard return expectations",
+    "dek": "At 8-13 and fourth in the Atlantic, Toronto has little margin for delay as it tries to stay competitive without its two-time Finals MVP. Leonard has not played since Oct. 23, and with no confirmed clearance for contact or return date, Monday's meeting with Charlotte is unlikely",
     "source": "Toronto Sun",
-    "link": "https://torontosun.com/sports/basketball/nba/toronto-raptors/should-allen-graves-remain-starter-healthy",
-    "date": "December 5, 2026"
+    "link": "https://torontosun.com/sports/basketball/nba/toronto-raptors/raptors-imminent-kawhi-leonard-return-expectations",
+    "date": "December 6, 2026"
   },
   "ticker": [
     {
       "badge": "NHL",
       "badge_style": "nhl",
-      "text": "Next: Leafs at Hurricanes - Sat 12/5 7:00 PM ET"
+      "text": "Leafs fell to Hurricanes 4-3"
     },
     {
       "badge": "NHL",
       "badge_style": "nhl",
-      "text": "Leafs (11-15) - 11th in Eastern Conference"
+      "text": "Next: Leafs at Stars - Wed 12/9 7:30 PM ET"
     },
     {
       "badge": "NHL",
       "badge_style": "nhl",
-      "text": "Maple Leafs' Nylander assured he won't be traded amid slump",
-      "published": "2026-12-04T21:12:13+00:00"
+      "text": "Leafs (11-15) - 12th in Eastern Conference"
+    },
+    {
+      "badge": "NHL",
+      "badge_style": "nhl",
+      "text": "Maple Leafs left conflicted after OT loss to NHL-best Hurricanes",
+      "published": "2026-12-06T05:03:47+00:00"
     },
     {
       "badge": "MLB",
       "badge_style": "mlb",
-      "text": "Morejon's contract with Blue Jays includes bonus, deferred money",
-      "published": "2026-12-04T17:31:18+00:00"
-    },
-    {
-      "badge": "MLB",
-      "badge_style": "mlb",
-      "text": "Why Gaston, greatest manager in Blue Jays history, is worthy of HOF",
-      "published": "2026-12-04T20:37:37+00:00"
+      "text": "Jays: Offseason"
     },
     {
       "badge": "NBA",
@@ -1334,8 +1332,8 @@
     {
       "badge": "NBA",
       "badge_style": "nba",
-      "text": "'Ramping up': ESPN's Charania gives update on Raptors' Leonard",
-      "published": "2026-12-04T22:05:18+00:00"
+      "text": "Charlotte faces Toronto, looks to stop road losing streak",
+      "published": "2026-12-06T07:04:34+00:00"
     },
     {
       "badge": "NFL",
@@ -1350,20 +1348,62 @@
     {
       "badge": "NFL",
       "badge_style": "nfl",
-      "text": "Washington Commanders 2026 NFL Playoff Simulator",
-      "published": "2026-12-05T00:00:49+00:00"
+      "text": "Since Week 6 loss to 49ers, Commanders have surged",
+      "published": "2026-12-06T03:57:24+00:00"
     }
   ],
-  "scoreboard": [],
+  "scoreboard": [
+    {
+      "team": "leafs",
+      "game_date": "2026-12-05",
+      "name": "Leafs",
+      "league": "NHL",
+      "logo": "tor",
+      "opp_name": "Hurricanes",
+      "opp_logo": "car",
+      "team_score": 3,
+      "opp_score": 4,
+      "result": "L",
+      "date": "Dec 5",
+      "preseason": false,
+      "stars": [
+        {
+          "tag": "GOAL",
+          "tone": "",
+          "name": "Duhaime",
+          "stat": "1G"
+        },
+        {
+          "tag": "GOAL",
+          "tone": "",
+          "name": "Paul",
+          "stat": "1G"
+        },
+        {
+          "tag": "GOAL",
+          "tone": "",
+          "name": "Sissons",
+          "stat": "1G"
+        },
+        {
+          "tag": "SV",
+          "tone": "save",
+          "name": "Stolarz",
+          "stat": "35 saves, .897"
+        }
+      ],
+      "link": "https://www.youtube.com/watch?v=LpR3SzZzYRw"
+    }
+  ],
   "at_a_glance": [
     {
       "team": "leafs",
       "name": "Leafs",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
       "record": "11-15",
-      "status": "11th in Eastern Conference",
+      "status": "12th in Eastern Conference",
       "status_class": "red",
-      "stat": "Streak: L1"
+      "stat": "Streak: L2"
     },
     {
       "team": "jays",
@@ -1397,24 +1437,10 @@
     {
       "team": "leafs",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
-      "matchup": "Leafs at Hurricanes",
-      "detail": "7:00 PM ET",
-      "channel": "Sportsnet",
-      "off": false,
-      "preview": {
-        "duel": {
-          "label": "In goal",
-          "status": "projected",
-          "ours": {
-            "name": "Bobrovsky",
-            "sub": "3-10-3, 3.5 GAA"
-          },
-          "theirs": {
-            "name": "Kochetkov",
-            "sub": "14-2-1, 1.89 GAA"
-          }
-        }
-      }
+      "matchup": "Leafs",
+      "detail": "Next: Wed 12/9 at Stars 7:30 PM ET",
+      "channel": "",
+      "off": true
     },
     {
       "team": "jays",
@@ -1435,23 +1461,48 @@
     {
       "team": "commanders",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
-      "matchup": "Commanders",
-      "detail": "Next: Sun 12/6 at Titans 1:00 PM ET",
-      "channel": "",
-      "off": true
+      "matchup": "Commanders at Titans",
+      "detail": "1:00 PM ET",
+      "channel": "CBS",
+      "off": false,
+      "preview": {
+        "injuries": [
+          {
+            "status": "Out",
+            "tone": "out",
+            "players": [
+              {
+                "name": "McCaffrey",
+                "note": "neck"
+              },
+              {
+                "name": "Robertson",
+                "note": "ankle"
+              },
+              {
+                "name": "Williams",
+                "note": "knee - meniscus"
+              }
+            ],
+            "more": 0
+          },
+          {
+            "status": "Questionable",
+            "tone": "questionable",
+            "players": [
+              {
+                "name": "Patrick",
+                "note": "back"
+              }
+            ],
+            "more": 0
+          }
+        ]
+      }
     }
   ],
   "week_ahead": {
     "games": [
-      {
-        "day": "Sat 12/5",
-        "team": "leafs",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
-        "name": "Leafs",
-        "opp": "at Hurricanes",
-        "time": "7:00 PM ET",
-        "tv": "Sportsnet"
-      },
       {
         "day": "Sun 12/6",
         "team": "commanders",
@@ -1496,17 +1547,43 @@
         "opp": "vs. Golden Knights",
         "time": "7:00 PM ET",
         "tv": "Sportsnet"
+      },
+      {
+        "day": "Sun 12/13",
+        "team": "commanders",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+        "name": "Commanders",
+        "opp": "vs. Texans",
+        "time": "1:00 PM ET",
+        "tv": "CBS"
+      },
+      {
+        "day": "Sun 12/13",
+        "team": "raptors",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
+        "name": "Raptors",
+        "opp": "at Thunder",
+        "time": "3:30 PM ET",
+        "tv": ""
+      },
+      {
+        "day": "Sun 12/13",
+        "team": "leafs",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
+        "name": "Leafs",
+        "opp": "vs. Ducks",
+        "time": "7:00 PM ET",
+        "tv": "Sportsnet"
       }
     ],
     "note": ""
   },
   "morning_brief": {
     "article": {
-      "title": "Maple Leafs Tell Nylander He Won't Be Traded",
+      "title": "Maple Leafs Lose 4-3 to Hurricanes in Overtime",
       "paragraphs": [
-        "William Nylander will stay with the Maple Leafs after general manager John Chayka assured him the team is not moving him. Nylander, who also said he does not want a trade, will try to end his slump tonight when the Leafs visit the Hurricanes at 7:00 p.m. ET on Sportsnet. Bobrovsky is projected to face Kochetkov, whose 1.89 goals-against average leads the matchup.",
-        "The Blue Jays are looking ahead to their March 25 regular-season opener at Yankee Stadium, with Davis Schneider reflecting on his Toronto tenure during the offseason. The Raptors host the Hornets Monday at 7:30 p.m. ET, while Kawhi Leonard is ramping up at practice and could return in December. The Commanders visit the Titans Sunday at 1:00 p.m. ET on CBS, carrying a 5-5-1 record into the game.",
-        "The Leafs enter tonight 11-15 and 11th in the Eastern Conference."
+        "The Leafs led twice but lost 4-3 to the Hurricanes in overtime Saturday, with Brandon Duhaime, Nick Paul and Colton Sissons scoring. Anthony Stolarz made 35 saves, and Toronto heads to Dallas for a Wednesday 7:30 p.m. ET game on Prime Video. The Leafs are 11-15 and 12th in the Eastern Conference.",
+        "The Jays are looking ahead to March 25, when they open the regular season at Yankee Stadium at 1:35 p.m. ET. The Raptors host Charlotte Monday at 7:30 p.m. ET, working through an injury-heavy stretch with an 8-13 record. The Commanders visit Tennessee today at 1 p.m. ET on CBS, carrying a 5-5-1 record into a game that will be played without Luke McCaffrey, Amik Robertson and Antonio Williams; Lucas Patrick is questionable."
       ]
     }
   }
