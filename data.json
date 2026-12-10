@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated": "2026-12-09T10:31:25.414365-05:00",
-    "date_display": "December 9, 2026",
+    "updated": "2026-12-10T12:18:52.883089-05:00",
+    "date_display": "December 10, 2026",
     "data_health": {
-      "espn_ok": 43,
+      "espn_ok": 44,
       "espn_failed": 0,
       "espn_via_mirror": 0,
       "espn_failed_urls": [],
@@ -19,16 +19,16 @@
     "leafs": {
       "full_name": "Toronto Maple Leafs",
       "league": "NHL",
-      "record": "11-15",
+      "record": "11-16",
       "detail": "12th in Eastern Conference",
       "lotl": {
         "label": "What's Going On With the Leafs",
-        "body": "The Leafs have stopped bleeding only long enough to make the wound look respectable. <strong>Gavin McKenna's placement on injured reserve is the latest blow</strong> - the rookie will miss his second straight game, while Oliver Ekman-Larsson remains day-to-day and Chris Tanev is still sidelined week-to-week. Toronto's 4-3 loss to Carolina on Dec. 5 extended a two-game skid, leaving the club 11-15, 12th in the Eastern Conference, with 27 points and 18 games separating it from the pace it needs. William Nylander is showing enough progress to keep hope alive, but hope is not offense, and Auston Matthews cannot carry every possession alone. The margin is shrinking fast. <strong>Tonight's 7:30 p.m. visit to Dallas is the test: without McKenna, can Nylander and Matthews finally make the attack dangerous again?</strong>",
-        "updated": "Updated December 9, 2026"
+        "body": "The alarm bells are no longer background noise in Toronto - they are the soundtrack. <strong>The Maple Leafs were blanked 3-0 by Dallas on Wednesday</strong>, their third straight loss and third shutout in 32 games, leaving them 11-16, 12th in the Eastern Conference with 27 points and 18 games behind. The problem is not mysterious: the stars have stopped finishing. Auston Matthews managed one five-on-five shot against the Stars and has only six even-strength goals this season, while William Nylander's goal drought has reached a career-worst 14 games. Rookie Gavin McKenna remains out with an upper-body injury, and Oliver Ekman-Larsson also missed the game. This is a team drifting, not merely slumping. <strong>Saturday's 7 p.m. ET visit from Vegas is the next test: Toronto must find five-on-five offense before this season becomes an exercise in damage control.</strong>",
+        "updated": "Updated December 10, 2026"
       },
       "key_numbers": [
         {
-          "number": "11-15",
+          "number": "11-16",
           "label": "Season Record",
           "note": "12th in Eastern Conference"
         },
@@ -38,7 +38,7 @@
           "note": "12th in Eastern Conference"
         },
         {
-          "number": "L2",
+          "number": "L3",
           "label": "Streak",
           "note": "Current streak"
         },
@@ -49,6 +49,19 @@
         }
       ],
       "recent_results": [
+        {
+          "date": "Dec 9",
+          "result": "L",
+          "team_score": 0,
+          "opp_name": "Stars",
+          "opp_score": 3,
+          "opp_logo": "dal",
+          "league": "nhl",
+          "game_date": "2026-12-09",
+          "game_ts": "2026-12-10T00:30Z",
+          "game_id": "401892892",
+          "season_type": 2
+        },
         {
           "date": "Dec 5",
           "result": "L",
@@ -87,19 +100,6 @@
           "game_ts": "2026-12-01T00:30Z",
           "game_id": "401892828",
           "season_type": 2
-        },
-        {
-          "date": "Nov 28",
-          "result": "L",
-          "team_score": 2,
-          "opp_name": "Penguins",
-          "opp_score": 3,
-          "opp_logo": "pit",
-          "league": "nhl",
-          "game_date": "2026-11-28",
-          "game_ts": "2026-11-29T00:00Z",
-          "game_id": "401892815",
-          "season_type": 2
         }
       ],
       "last_game_highlights": {
@@ -115,42 +115,42 @@
         {
           "source": "ESPN",
           "source_class": "espn",
-          "headline": "Leafs fell to Hurricanes 4-3",
-          "dek": "The loss extended Toronto's skid to two games and left the Leafs searching for consistency as December began to resemble their difficult November. At 11-15, they remain outside the Eastern Conference's playoff picture, making every dropped point increasingly costly.",
-          "date": "Dec 5",
-          "link": "https://www.espn.com/nhl/recap?gameId=401892866"
+          "headline": "Leafs fell to Stars 3-0",
+          "dek": "Jake Oettinger stopped all 30 Toronto shots, leaving the Leafs scoreless through three periods and extending their slide toward the Eastern Conference's lower tier. At 11-16, the shutout adds urgency to a regular-season race already demanding a stronger response from Toronto.",
+          "date": "Dec 9",
+          "link": "https://www.espn.com/nhl/recap?gameId=401892892"
         },
         {
           "source": "The Athletic",
           "source_class": "athletic",
-          "headline": "Gavin McKenna to miss second straight game after Maple Leafs place him on IR",
-          "dek": "McKenna's absence removes a productive rookie from a Toronto lineup already sitting 12th in the Eastern Conference at 11-15. He had 19 points in 30 games and was riding a five-game point streak before the upper-body injury, leaving the Leafs without a key offensive spark in",
-          "date": "December 8, 2026",
-          "link": "https://www.nytimes.com/athletic/7847752/2026/12/08/gavin-mckenna-maple-leafs-injured-reserve/"
+          "headline": "Auston Matthews isn't scoring like he used to. The Maple Leafs are missing the goals",
+          "dek": "Toronto has scored only 24 even-strength goals since Nov. 1, second-fewest in the NHL, leaving a 11-16 record with little margin for error. Matthews has one five-on-five goal in his past 16 games, while Nylander's career-worst 14-game drought has left the Leafs' top-end offense",
+          "date": "December 10, 2026",
+          "link": "https://www.nytimes.com/athletic/7851974/2026/12/10/auston-matthews-maple-leafs-offense/"
+        },
+        {
+          "source": "The Globe and Mail",
+          "source_class": "web",
+          "headline": "Oettinger has NHL-best sixth shutout in Stars' 3-0 win over Maple Leafs",
+          "dek": "The loss dropped Toronto to 11-16-5 and extended its skid to three games, adding pressure to a club already outside the Eastern Conference playoff picture. Oettinger's 30-save performance also marked the Stars' fourth win in five games and Dallas' fourth consecutive victory over",
+          "date": "December 10, 2026",
+          "link": "https://www.theglobeandmail.com/sports/hockey/article-oettinger-has-nhl-best-sixth-shutout-in-stars-3-0-win-over-maple-leafs/"
         },
         {
           "source": "Toronto Sun",
           "source_class": "web",
-          "headline": "Leafs coach Jim Hiller has no answer for struggling Jonh Tavares, William Nylander",
-          "dek": "Toronto's playoff margin is already thin at 11-15, making the prolonged struggles of two core forwards especially costly. Nylander has gone 13 games without a goal, while Tavares is still searching for rhythm after returning from injury, leaving Jim Hiller without an obvious fix",
-          "date": "December 8, 2026",
-          "link": "https://torontosun.com/sports/hockey/nhl/toronto-maple-leafs/not-good-maple-leafs-hiller-has-no-answer-for-struggling-tavares-nylander"
+          "headline": "William Nylander, Sergei Bobrovsky come up short again as Maple Leafs shut out",
+          "dek": "Toronto has lost three straight and four of five, falling to 11-16-5 as its scoring problems deepen. Nylander's career-high 14-game goal drought and Bobrovsky's ninth consecutive loss leave two essential pieces struggling while the Maple Leafs slip further in the Eastern",
+          "date": "December 10, 2026",
+          "link": "https://torontosun.com/sports/hockey/nhl/toronto-maple-leafs/nylander-bobrovsky-struggle-stars-beat-leafs"
         },
         {
-          "source": "Daily Faceoff",
-          "source_class": "web",
-          "headline": "Leafs place Gavin McKenna on injured reserve",
-          "dek": "The rookie's absence extends beyond Saturday's loss in Carolina, forcing Toronto to go without its top pick again Wednesday against Dallas. McKenna has 19 points in 30 games, a significant loss for a Leafs team sitting 12th in the Eastern Conference at 11-15.",
-          "date": "December 8, 2026",
-          "link": "https://www.dailyfaceoff.com/news/toronto-maple-leafs-place-gavin-mckenna-injured-reserve-nhl-news-chadwick-haymes-ahl-marlies"
-        },
-        {
-          "source": "CBS Sports",
-          "source_class": "web",
-          "headline": "Use FanDuel promo code to get $200 in bonus bets for Utah State-BYU, Maple Leafs-Stars, college basketball",
-          "dek": "Toronto enters Wednesday's matchup in Dallas at 11-15-5, with a 3-4-3 record over its last 10 games and little margin for another setback. The Stars are 18-9-2 and hosting the Leafs, making the featured wager a sharp contrast between Toronto's uphill playoff push and Dallas'",
-          "date": "December 9, 2026",
-          "link": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-utah-state-byu-maple-leafs-stars-college-basketball/"
+          "source": "ESPN",
+          "source_class": "espn",
+          "headline": "Wysh List: Preseason bold predictions heat check for all 32 NHL teams",
+          "dek": "Toronto's preseason call to miss the playoffs is looking less bold than prophetic, with the Maple Leafs sitting 12th in the Eastern Conference at 11-16. After a 3-0 loss to Dallas, the team has little margin for error if it hopes to turn a fading forecast around.",
+          "date": "December 10, 2026",
+          "link": "https://www.espn.com/nhl/story/_/id/50734273/nhl-2026-27-predictions-picks-playoffs-stats-awards-playoffs-stanley-cup-wysh-list"
         }
       ],
       "standings": {
@@ -247,7 +247,7 @@
                 "you": true,
                 "vals": [
                   "11",
-                  "15",
+                  "16",
                   "5",
                   "27"
                 ]
@@ -259,7 +259,7 @@
                 "you": false,
                 "vals": [
                   "10",
-                  "16",
+                  "17",
                   "3",
                   "23"
                 ]
@@ -336,10 +336,10 @@
                 "you": false,
                 "seed": "M2",
                 "vals": [
-                  "23",
+                  "24",
                   "8",
                   "0",
-                  "46"
+                  "48"
                 ]
               },
               {
@@ -432,7 +432,7 @@
                 "seed_style": "faint",
                 "vals": [
                   "11",
-                  "15",
+                  "16",
                   "5",
                   "27"
                 ]
@@ -488,7 +488,7 @@
                 "seed_style": "faint",
                 "vals": [
                   "10",
-                  "16",
+                  "17",
                   "3",
                   "23"
                 ]
@@ -528,8 +528,8 @@
       "detail": "2nd in AL East",
       "lotl": {
         "label": "What's Going On With the Jays",
-        "body": "Baseball's winter has frozen the Blue Jays' machinery, but Toronto's ambitions are plainly visible beneath the ice. <strong>The lockout has thrown the club's international spending strategy into uncertainty</strong> just after it committed $1.32 million to six young pitchers, including Taiwanese right-hander Jackson Miller and Korean signings Kwon Si-woo and Jo Woo-jin. That is a serious bet on depth for a team whose final ledger sits at -2.0 points, with the season over and no standings drama left to manufacture. The more immediate intrigue is Randy Arozarena: Toronto reportedly had interest before the shutdown, and his right-handed power would answer an obvious roster need. Today's minor-league Rule 5 Draft remains baseball's lone open transaction window, while the major-league phase is postponed. <strong>Watch the lockout first, then the January 15 international market and Toronto's pursuit of a middle-of-the-order bat before camp opens.</strong>",
-        "updated": "Updated December 9, 2026"
+        "body": "The Blue Jays are shopping in the bargain aisle, but at least they are shopping with purpose. <strong>Toronto added Thomas Pannone and Jacob Amaya on minor-league deals</strong>, a reunion with a familiar left arm and a glove-first infielder who give Triple-A Buffalo useful depth without clogging the major-league roster. That matters for a club whose final mark was -2.0 points, though the number belongs in the rear-view mirror, not the morning's headline. The sharper move remains the offseason addition of Jazz Chisholm Jr., whose athleticism and volatility could reshape the lineup's personality. Toronto also selected Oswaldo Osorio and lost Tucker Toman in the minor-league Rule 5 Draft - small transactions, but revealing ones in a farm system under inspection. <strong>Now watch the labor situation, the next wave of free-agent decisions and whether these depth pieces become camp competitors before the March 25 opener at Yankee Stadium.</strong>",
+        "updated": "Updated December 10, 2026"
       },
       "key_numbers": [
         {
@@ -554,44 +554,44 @@
       },
       "the_latest": [
         {
+          "source": "Sportsnet",
+          "source_class": "sportsnet",
+          "headline": "Blue Jays sign Thomas Pannone, Jacob Amaya to minor-league deals",
+          "dek": "The Blue Jays are adding low-cost depth at two positions, with Thomas Pannone returning to an organization he reached the majors with and Jacob Amaya offering a glove-first infield option. Both are headed for Triple-A Buffalo, giving Toronto reinforcements on hand if injuries or",
+          "date": "December 9, 2026",
+          "link": "https://www.sportsnet.ca/mlb/article/blue-jays-sign-thomas-pannone-jacob-amaya-to-minor-league-deals/"
+        },
+        {
+          "source": "ESPN",
+          "source_class": "espn",
+          "headline": "The biggest contender holes coming out of MLB's free agent frenzy",
+          "dek": "Toronto added Jazz Chisholm Jr., Adrian Morejon and Kaima Taira, but its lineup still lacks dependable right-handed production. With Anthony Santander's future uncertain and corner outfield options unproven, another impact bat remains the clearest priority when roster moves",
+          "date": "December 10, 2026",
+          "link": "https://www.espn.com/mlb/story/_/id/50732182/contender-holes-free-agency-lockout"
+        },
+        {
           "source": "ESPN",
           "source_class": "espn",
           "headline": "Best fits for top remaining MLB free agents",
-          "dek": "Toronto has already added Jazz Chisholm Jr. and pitching help, but a right-handed outfield bat remains a clear need after a weak showing against left-handed pitching. With the lockout pausing transactions, the remaining free-agent class could determine whether the Blue Jays add",
+          "dek": "With Toronto already adding Jazz Chisholm Jr. and other pieces, the remaining market could determine whether the roster needs another impact bat or a more targeted upgrade. Randy Arozarena, Brandon Lowe and Ian Happ each fit the Blue Jays in different ways, making post-lockout",
           "date": "December 8, 2026",
           "link": "https://www.espn.com/mlb/story/_/id/50715816/best-fits-remaining-free-agents-offseason"
         },
         {
-          "source": "Sportsnet",
-          "source_class": "sportsnet",
-          "headline": "Lockout adds uncertainty to Blue Jays' international spending strategy",
-          "dek": "Toronto spent $1.32 million on international amateurs before the lockout, continuing an aggressive push into Asian and Dominican talent. With the Jan. 15 signing period now in limbo, the club's next wave of targets, commitments and spending rules could all change.",
-          "date": "December 8, 2026",
-          "link": "https://www.sportsnet.ca/mlb/article/lockout-adds-uncertainty-to-blue-jays-international-spending-strategy/"
-        },
-        {
-          "source": "ESPN",
-          "source_class": "espn",
-          "headline": "Winners, losers and takeaways from MLB's free agent frenzy",
-          "dek": "Toronto was among the offseason's most aggressive spenders, adding Adrian Morejon, Kaima Taira and Jazz Chisholm Jr. before the lockout froze the market. The moves addressed pitching and the infield, but interest in outfielder Randy Arozarena suggests the Blue Jays still need",
-          "date": "December 4, 2026",
-          "link": "https://www.espn.com/mlb/story/_/id/50677325/winners-losers-offseason-free-agent-frenzy"
-        },
-        {
           "source": "MLB.com",
           "source_class": "web",
-          "headline": "The Minor League phase of the Rule 5 Draft is today -- here's what to know",
-          "dek": "Toronto can add low-cost organizational depth or risk losing eligible prospects as the minor-league phase proceeds despite the lockout. Unlike the postponed major-league phase, selections do not carry 40-man roster requirements, making today's decisions relevant to the Blue",
+          "headline": "Complete results of the 2026 Rule 5 Draft",
+          "dek": "Toronto added infielder Oswaldo Osorio from the Dodgers system while losing prospect Tucker Toman to Kansas City in the minor-league phase. The results matter because the Blue Jays reshaped their organizational depth during an offseason lockout that canceled the major-league",
           "date": "December 9, 2026",
-          "link": "https://www.mlb.com/bluejays/news/rule-5-draft-2026-minor-league-phase-preview"
+          "link": "https://www.mlb.com/bluejays/news/2026-rule-5-draft-minor-league-phase"
         },
         {
           "source": "Sportsnet",
           "source_class": "sportsnet",
-          "headline": "Celtics' Tatum goes glass from downtown to beat first-half buzzer vs. Hawks",
-          "dek": "Boston's star turned a broken play into a momentum-swinging banked three, capping a 9-0 run and sending the Celtics into halftime ahead 62-45. The shot helped frame a dominant 111-97 NBA Cup semifinal win over Atlanta, with Tatum finishing with 33 points and 10 rebounds.",
-          "date": "December 8, 2026",
-          "link": "https://www.sportsnet.ca/nba/video/celtics-tatum-goes-glass-from-downtown-to-beat-first-half-buzzer-vs-hawks/"
+          "headline": "Blue Jays' Adrian and Melany Morejon sample and rank the best Canadian snacks",
+          "dek": "The Blue Jays' new reliever is settling into Toronto alongside his wife, Melany, after signing with the club this week. Their rankings run from ketchup chips to Coffee Crisp, offering a light first glimpse at the couple embracing their new Canadian home.",
+          "date": "December 10, 2026",
+          "link": "https://www.sportsnet.ca/mlb/video/blue-jays-adrian-and-melany-morejon-sample-and-rank-the-best-canadian-snacks/"
         }
       ],
       "standings": {
@@ -703,8 +703,8 @@
       "detail": "4th in Atlantic Division",
       "lotl": {
         "label": "What's Going On With the Raptors",
-        "body": "A franchise-record night can illuminate a team's promise and expose its fragility at the same time. <strong>Scottie Barnes' 54 points in Monday's 117-111 victory over Charlotte</strong> did both, tying Toronto's single-game mark and dragging the Raptors to 9-13, still fourth in the Atlantic Division and eight games behind. That is a win, and a welcome one-game streak, but Barnes is being asked to perform rescue work every night. Kawhi Leonard, sidelined by swelling in his left knee, called the recovery \"very frustrating\" and has no return timetable; RJ Barrett remains day-to-day with a hamstring strain. Toronto cannot ask Barnes to keep playing superhero and call it a plan. The next test comes Thursday at Milwaukee at 8 p.m. ET - <strong>watch whether Barnes' historic burst travels, or whether the Bucks expose how much help this roster still needs.</strong>",
-        "updated": "Updated December 9, 2026"
+        "body": "<strong>The Raptors beat the Hornets 117-111</strong>, moving to 9-13 on the season. They sit 4th in atlantic division, and the standings race sharpens a little every night. Before that, the club lost to the Spurs 109-120. There is runway left in the schedule, and the work on rotations and matchups matters as much as the scoreboard. <strong>Next up: at Bucks on Thu 12/10 at 8:00 PM ET.</strong> Around the NBA, the offseason machinery is already whirring - front offices are mapping out draft boards, free-agent target lists are being quietly circulated, and cap projections are being stress-tested against every conceivable scenario. For the Toronto Raptors, the conversation centers on which direction the rebuild takes next and whether the draft lottery delivers the kind of franchise-altering talent that can accelerate the timeline.",
+        "updated": "Updated December 10, 2026"
       },
       "key_numbers": [
         {
@@ -796,41 +796,41 @@
           "source": "ESPN",
           "source_class": "espn",
           "headline": "Raptors beat Hornets 117-111",
-          "dek": "Scottie Barnes matched Toronto's single-game scoring record with 54 points, powering the Raptors past Charlotte despite entering the night two games below .500. The win moved Toronto to 9-13 and fourth in the Atlantic Division, with a road matchup against Milwaukee next.",
+          "dek": "Scottie Barnes' career-high 54 points powered Toronto past Charlotte, giving the Raptors a needed win as they sit 9-13 and fourth in the Atlantic. The victory also sends them into Thursday's Milwaukee matchup with momentum and a chance to build on their recent offensive surge.",
           "date": "Dec 7",
           "link": "https://www.espn.com/nba/recap?gameId=401937104"
         },
         {
           "source": "Sportsnet",
           "source_class": "sportsnet",
-          "headline": "Raptors' Leonard gives back as 'frustrating' recovery continues",
-          "dek": "Leonard has missed 20 games with left-knee swelling and offered no firm return date, though he said his recovery is progressing and he is ramping up on-court work. His holiday gesture for 30 children came as Toronto navigates a 9-13 start without its biggest offseason addition.",
-          "date": "December 8, 2026",
-          "link": "https://www.sportsnet.ca/nba/article/raptors-leonard-gives-back-as-frustrating-recovery-continues/"
+          "headline": "Ranking Barnes' 54-point masterpiece among 10 greatest Raptors performances",
+          "dek": "Barnes matched Fred VanVleet's franchise record with 54 points, adding seven rebounds and seven assists to lift Toronto past Charlotte and snap a two-game skid. At 9-13 and fourth in the Atlantic, the breakout performance carries added weight as the Raptors try to climb back",
+          "date": "December 9, 2026",
+          "link": "https://www.sportsnet.ca/nba/article/ranking-barnes-54-point-masterpiece-among-10-greatest-raptors-performances/"
+        },
+        {
+          "source": "The Globe and Mail",
+          "source_class": "web",
+          "headline": "Raptors assign Kawhi Leonard to G League affiliate",
+          "dek": "The assignment gives Kawhi Leonard a controlled practice setting as he works back from left knee swelling, with a potential return in the coming weeks. For a 9-13 Toronto team sitting fourth in the Atlantic, even a gradual step toward Leonard's comeback could reshape the playoff",
+          "date": "December 9, 2026",
+          "link": "https://www.theglobeandmail.com/sports/basketball/article-raptors-assign-kawhi-leonard-to-g-league-affiliate/"
         },
         {
           "source": "Toronto Sun",
           "source_class": "web",
-          "headline": "How much longer can Scottie Barnes mask the Raptors' problems?",
-          "dek": "Barnes is averaging 29.1 points, 6.6 rebounds and 5.3 assists, yet Toronto remains 9-13 and fourth in the Atlantic. A three-game road trip through Milwaukee, Oklahoma City and Charlotte will test whether his production can sustain the Raptors or merely conceal deeper problems.",
-          "date": "December 8, 2026",
-          "link": "https://torontosun.com/sports/basketball/nba/toronto-raptors/how-long-scottie-barnes-mask-problems"
+          "headline": "Updates on when Raptors might finally get Leonard, Barrett back",
+          "dek": "With Toronto at 9-13 and trying to stay relevant in the Atlantic, reinforcements could change the shape of a middling start. Barrett is questionable after returning to full practice, while Leonard remains out but has begun ramping up with Raptors 905.",
+          "date": "December 10, 2026",
+          "link": "https://torontosun.com/sports/basketball/nba/toronto-raptors/updates-on-when-raptors-might-finally-get-leonard-barrett-back"
         },
         {
           "source": "CBS Sports",
           "source_class": "web",
           "headline": "Anthony Davis landing spots: Ranking top fits for star big man as Raptors, Warriors, more emerge as suitors",
-          "dek": "Toronto is emerging as one of the leading bidders for Davis, giving a 9-13 team a chance to reshape its frontcourt before the playoff race tightens. With Washington unlikely to extend him and reportedly seeking two first-round picks, any pursuit would test how aggressively the",
+          "dek": "With Toronto sitting at 9-13 and fourth in the Atlantic, adding Davis would signal an aggressive push to reshape a middling season. Washington's lack of expected extension talks could make the Raptors' offer, roster fit and willingness to pay the price central to the deadline",
           "date": "December 8, 2026",
           "link": "https://www.cbssports.com/nba/news/anthony-davis-landing-spots-trade-wizards-hawks-raptors-warriors-blazers/"
-        },
-        {
-          "source": "The Athletic",
-          "source_class": "athletic",
-          "headline": "Scottie Barnes' 54 points tie Raptors record, pass Luka Dončić's for NBA season high",
-          "dek": "Barnes' eruption delivered Toronto a needed win as the Raptors sit 9-13 and fourth in the Atlantic, keeping them within reach of the division race. His 54 points matched Fred VanVleet's franchise record and became the NBA's highest individual total this season, surpassing Luka",
-          "date": "December 8, 2026",
-          "link": "https://www.nytimes.com/athletic/7846589/2026/12/07/scottie-barnes-raptors-54-points-career-high/"
         }
       ],
       "standings": {
@@ -1033,8 +1033,8 @@
       "detail": "2nd in NFC East",
       "lotl": {
         "label": "What's Going On With the Commanders",
-        "body": "A season that seemed ready to bend toward Washington instead hit the ditch in Nashville. The 27-20 loss to Tennessee left the Commanders at 5-6-1, still second in the NFC East but two games behind, with a one-game skid now clouding the road ahead. <strong>The encouraging news arrived Monday: Jayden Daniels' MRI showed no serious damage to his left ankle, and Dan Quinn expects the quarterback to practice this week.</strong> That matters because Daniels lasted only two plays before leaving Sunday's game, forcing Marcus Mariota into the afternoon's burden. The clean scan is relief, not clearance; Daniels' availability and mobility remain the story. Washington cannot afford another slow start, nor another defensive breakdown like the 83-yard touchdown it surrendered. <strong>Houston visits Sunday at 1 p.m. ET on CBS, and the Texans will test whether Daniels - and this season - has any life left.</strong>",
-        "updated": "Updated December 9, 2026"
+        "body": "The Commanders are losing their grip on a season that once promised more. <strong>Sunday's 27-20 loss to Tennessee exposed the offense again</strong> - the running game remains inconsistent, explosive plays are scarce, and the makeover built to ease Jayden Daniels' burden has instead left Washington sputtering through slow starts. At 5-6-1, second in the NFC East and two games behind, Washington has little margin for another stumble after its one-game winning streak vanished in Nashville. Daniels is the pivot point, and the encouraging news is real: his ankle MRI was clean, and after limited work Wednesday, he is set to be a full participant Thursday. But a healthy quarterback cannot repair missed blocks and missed assignments by himself. <strong>Sunday's 1 p.m. meeting with Houston is the test: can Daniels return, and can this offense finally give him a reason to trust it?</strong>",
+        "updated": "Updated December 10, 2026"
       },
       "key_numbers": [
         {
@@ -1126,25 +1126,33 @@
           "source": "ESPN",
           "source_class": "espn",
           "headline": "Commanders fell to Titans 27-20",
-          "dek": "The loss snapped a three-game winning streak and left Washington two games behind the Giants in the NFC East with five games remaining. Jayden Daniels' clean MRI offers hope, but the offense struggled after his early ankle injury, making his practice status central to the",
+          "dek": "The loss drops Washington to 5-6-1 and leaves it two games behind the Giants with five contests remaining. A playoff push now depends on closing that gap, beginning with Sunday's matchup against Houston.",
           "date": "Dec 6",
           "link": "https://www.espn.com/nfl/recap?gameId=401873102"
         },
         {
           "source": "The Athletic",
           "source_class": "athletic",
-          "headline": "Jayden Daniels' latest injury could have lasting reverberations for Commanders",
-          "dek": "Daniels avoided major ankle damage, but his availability and mobility now loom over a team clinging to second place in the NFC East at 5-6-1. Washington's Week 14 matchup with Houston could turn on whether its franchise quarterback can practice fully and regain his effectiveness",
-          "date": "December 7, 2026",
-          "link": "https://www.nytimes.com/athletic/7843834/2026/12/07/jayden-daniels-ankle-injury-commanders-offense/"
+          "headline": "The Commanders' offensive makeover hasn't worked. Here are the biggest problems",
+          "dek": "At 5-6-1, Washington remains within reach in the NFC East, but its offensive identity is eroding at the worst possible time. The running game has stalled, explosive plays are scarce and four straight scoreless first quarters have exposed the cost of entrusting a first-time",
+          "date": "December 10, 2026",
+          "link": "https://www.nytimes.com/athletic/7852218/2026/12/10/commanders-offense-jayden-daniels-david-blough/"
         },
         {
           "source": "ESPN",
           "source_class": "espn",
-          "headline": "Ranking nine potential NFL head coach openings: What are the best, worst jobs?",
-          "dek": "At 5-6-1 and two games behind the Giants with five games left, Washington's season is drifting toward a consequential offseason. Dan Quinn's status, Jayden Daniels' health and an offense that ranks near the bottom in production make the Commanders a revealing test case in any",
-          "date": "December 9, 2026",
-          "link": "https://www.espn.com/nfl/story/_/id/50722962/ranking-nfl-head-coach-best-worst-potential-openings-2027"
+          "headline": "2027 NFL offseason: Early roster needs for all 32 teams for free agency, draft",
+          "dek": "At 5-6-1 and two games behind the Giants, Washington still has a path in the NFC East, but its offensive inconsistency is making the roster's 2027 priorities clear. Quarterback health, protection for Jayden Daniels and reinforcements around a unit that has scored one",
+          "date": "December 10, 2026",
+          "link": "https://www.espn.com/nfl/story/_/id/50726494/2027-nfl-offseason-needs-free-agency-draft-prospects"
+        },
+        {
+          "source": "The Athletic",
+          "source_class": "athletic",
+          "headline": "Commanders QB Jayden Daniels gets good news on MRI, will practice this week",
+          "dek": "A clean MRI gives Washington a path to get its starting quarterback back after he exited the loss to Tennessee with an ankle injury. With the 5-6-1 Commanders chasing Dallas in the NFC East, Daniels' availability for Sunday's matchup with Houston could shape their playoff push.",
+          "date": "December 7, 2026",
+          "link": "https://www.nytimes.com/athletic/7845614/2026/12/07/jayden-daniels-commanders-ankle-injury-update/"
         }
       ],
       "standings": {
@@ -1239,71 +1247,76 @@
     }
   },
   "featured": {
-    "team": "raptors",
-    "kicker": "Toronto Raptors - Regular Season",
-    "headline": "Barnes enjoys an all-time game with 54-point effort against Hornets",
-    "dek": "Barnes matched Fred VanVleet's franchise scoring record with 54 points, lifting Toronto to a 117-111 win and ending a two-game skid. At 9-13 and fourth in the Atlantic, the Raptors carry that momentum into Thursday's road test against Milwaukee.",
-    "source": "The Globe and Mail",
-    "link": "https://www.theglobeandmail.com/sports/basketball/article-barnes-enjoys-an-all-time-game-with-54-point-effort-against-hornets/",
-    "date": "December 9, 2026"
+    "team": "leafs",
+    "kicker": "Toronto Maple Leafs - Regular Season",
+    "headline": "Maple Leafs' scoring woes continue in shutout loss to Stars",
+    "dek": "Toronto has now lost three straight while producing an offense that ranks below last season's much-maligned attack, leaving the 11-16 club in a precarious spot near the bottom of the East. William Nylander's career-long 14-game goal drought compounds the concern as the Leafs",
+    "source": "Sportsnet",
+    "link": "https://www.sportsnet.ca/nhl/article/maple-leafs-scoring-woes-continue-in-shutout-loss-to-stars/",
+    "date": "December 10, 2026"
   },
   "two_up": [
     {
-      "team": "jays",
-      "kicker": "Toronto Blue Jays - Offseason",
-      "headline": "What will it take to get Delgado to Cooperstown?",
-      "dek": "Carlos Delgado's Hall of Fame case has been revived after he earned nine of 16 votes from the Contemporary Baseball Era Players Committee last year. The former Blue Jays slugger still needs three more votes to reach the 75% threshold, turning a once-dismissed candidacy into a",
-      "source": "MLB.com",
-      "link": "https://www.mlb.com/bluejays/news/carlos-delgado-case-for-hall-of-fame",
-      "date": "December 9, 2026"
+      "team": "raptors",
+      "kicker": "Toronto Raptors - Regular Season",
+      "headline": "Is the Toronto Raptors' slow start to the season a case of foul play?",
+      "dek": "Toronto's 9-13 record reflects more than bad luck: the Raptors lead the league in fouls per possession and are surrendering too many free throws. With Scottie Barnes driving the offense, Toronto has enough talent to recover, but its defensive discipline must improve quickly.",
+      "source": "The Athletic",
+      "link": "https://www.nytimes.com/athletic/7847393/2026/12/10/toronto-raptors-start-nba-kawhi-update/",
+      "date": "December 10, 2026"
     },
     {
-      "team": "leafs",
-      "kicker": "Toronto Maple Leafs - Regular Season",
-      "headline": "Maple Leafs notebook: Hiller seeing progress from Nylander, McKenna remains sidelined",
-      "dek": "With Toronto sitting 11-15 and fighting to climb from 12th in the East, William Nylander's form is central to any December turnaround after a 13-game goal drought. Gavin McKenna's upper-body injury removes a promising offensive option just as the Leafs need more production.",
-      "source": "Sportsnet",
-      "link": "https://www.sportsnet.ca/nhl/article/maple-leafs-notebook-hiller-seeing-progress-from-nylander-mckenna-remains-sidelined/",
-      "date": "December 9, 2026"
+      "team": "jays",
+      "kicker": "Toronto Blue Jays - Offseason",
+      "headline": "Top 5 debut seasons in Blue Jays history",
+      "dek": "The ranking highlights how quickly major acquisitions transformed Toronto, from Josh Donaldson's 2015 MVP campaign to Roger Clemens' dominant first season in 1997. It also features Hall of Famers Devon White, Paul Molitor and Roberto Alomar, underscoring the franchise's history",
+      "source": "MLB.com",
+      "link": "https://www.mlb.com/bluejays/news/blue-jays-best-debut-seasons",
+      "date": "December 10, 2026"
     }
   ],
   "extra_story": {
     "team": "commanders",
     "kicker": "Washington Commanders - Regular Season",
-    "headline": "Commanders QB Jayden Daniels gets good news on MRI, will practice this week",
-    "dek": "A clean MRI keeps Washington's playoff push from hinging on a backup quarterback after Daniels exited the loss to Tennessee. At 5-6-1 and two games behind the Giants, the Commanders need him progressing toward Sunday's home matchup with Houston.",
-    "source": "The Athletic",
-    "link": "https://www.nytimes.com/athletic/7845614/2026/12/07/jayden-daniels-commanders-ankle-injury-update/",
-    "date": "December 9, 2026"
+    "headline": "Jayden Daniels set to be a full participant in Thursday's practice",
+    "dek": "Daniels' progress matters as Washington tries to stay in the NFC East race at 5-6-1, with playoff hopes tightening. A full practice would strengthen his chances of facing Houston on Sunday after an ankle injury briefly limited him.",
+    "source": "NBC Sports",
+    "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jayden-daniels-set-to-be-a-full-participant-in-thursdays-practice",
+    "date": "December 10, 2026"
   },
   "ticker": [
     {
       "badge": "NHL",
       "badge_style": "nhl",
-      "text": "Next: Leafs at Stars - Wed 12/9 7:30 PM ET"
+      "text": "Leafs fell to Stars 3-0"
     },
     {
       "badge": "NHL",
       "badge_style": "nhl",
-      "text": "Leafs (11-15) - 12th in Eastern Conference"
+      "text": "Next: Leafs vs. Golden Knights - Sat 12/12 7:00 PM ET"
     },
     {
       "badge": "NHL",
       "badge_style": "nhl",
-      "text": "NHL Tonight: Keys to Wings-Devils, Leafs-Stars, Sharks-Kings",
-      "published": "2026-12-09T11:07:14+00:00"
+      "text": "Leafs (11-16) - 12th in Eastern Conference"
+    },
+    {
+      "badge": "NHL",
+      "badge_style": "nhl",
+      "text": "Maple Leafs' scoring woes continue in shutout loss to Stars",
+      "published": "2026-12-10T05:05:59+00:00"
     },
     {
       "badge": "MLB",
       "badge_style": "mlb",
-      "text": "Lockout adds uncertainty to Blue Jays' international spending strategy",
-      "published": "2026-12-08T16:00:45+00:00"
+      "text": "Complete results of the 2026 Rule 5 Draft",
+      "published": "2026-12-09T20:58:00+00:00"
     },
     {
       "badge": "MLB",
       "badge_style": "mlb",
-      "text": "What will it take to get Delgado to Cooperstown?",
-      "published": "2026-12-08T22:46:16+00:00"
+      "text": "Blue Jays sign Thomas Pannone, Jacob Amaya to minor-league deals",
+      "published": "2026-12-09T19:08:32+00:00"
     },
     {
       "badge": "NBA",
@@ -1318,8 +1331,8 @@
     {
       "badge": "NBA",
       "badge_style": "nba",
-      "text": "Raptors' Kawhi Leonard (knee) says not playing is 'frustrating'",
-      "published": "2026-12-09T12:32:45+00:00"
+      "text": "How Kawhi's synergy with Scottie could be unbelievable when he returns",
+      "published": "2026-12-10T16:11:57+00:00"
     },
     {
       "badge": "NFL",
@@ -1334,20 +1347,44 @@
     {
       "badge": "NFL",
       "badge_style": "nfl",
-      "text": "Commanders' run game remains inconsistent",
-      "published": "2026-12-08T17:43:38+00:00"
+      "text": "Jayden Daniels set to be a full participant in Thursday's practice",
+      "published": "2026-12-10T16:18:54+00:00"
     }
   ],
-  "scoreboard": [],
+  "scoreboard": [
+    {
+      "team": "leafs",
+      "game_date": "2026-12-09",
+      "name": "Leafs",
+      "league": "NHL",
+      "logo": "tor",
+      "opp_name": "Stars",
+      "opp_logo": "dal",
+      "team_score": 0,
+      "opp_score": 3,
+      "result": "L",
+      "date": "Dec 9",
+      "preseason": false,
+      "stars": [
+        {
+          "tag": "SV",
+          "tone": "save",
+          "name": "Bobrovsky",
+          "stat": "18 saves, .857"
+        }
+      ],
+      "link": "https://www.youtube.com/watch?v=LpR3SzZzYRw"
+    }
+  ],
   "at_a_glance": [
     {
       "team": "leafs",
       "name": "Leafs",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
-      "record": "11-15",
+      "record": "11-16",
       "status": "12th in Eastern Conference",
       "status_class": "red",
-      "stat": "Streak: L2"
+      "stat": "Streak: L3"
     },
     {
       "team": "jays",
@@ -1381,37 +1418,10 @@
     {
       "team": "leafs",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
-      "matchup": "Leafs at Stars",
-      "detail": "7:30 PM ET",
-      "channel": "Prime Video",
-      "off": false,
-      "preview": {
-        "injuries": [
-          {
-            "status": "Day-to-day",
-            "tone": "dtd",
-            "players": [
-              {
-                "name": "Ekman-Larsson",
-                "note": "upper body"
-              }
-            ],
-            "more": 0
-          }
-        ],
-        "duel": {
-          "label": "In goal",
-          "status": "projected",
-          "ours": {
-            "name": "Bobrovsky",
-            "sub": "3-10-3, 3.5 GAA"
-          },
-          "theirs": {
-            "name": "Oettinger",
-            "sub": "16-5-1, 2.1 GAA"
-          }
-        }
-      }
+      "matchup": "Leafs",
+      "detail": "Next: Sat 12/12 vs. Golden Knights 7:00 PM ET",
+      "channel": "",
+      "off": true
     },
     {
       "team": "jays",
@@ -1424,10 +1434,33 @@
     {
       "team": "raptors",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-      "matchup": "Raptors",
-      "detail": "Next: Thu 12/10 at Bucks 8:00 PM ET",
+      "matchup": "Raptors at Bucks",
+      "detail": "8:00 PM ET",
       "channel": "",
-      "off": true
+      "off": false,
+      "preview": {
+        "injuries": [
+          {
+            "status": "Out",
+            "tone": "out",
+            "players": [
+              {
+                "name": "Barrett",
+                "note": "hamstring"
+              },
+              {
+                "name": "Leonard",
+                "note": "knee"
+              },
+              {
+                "name": "Jackson-Davis",
+                "note": "ankle"
+              }
+            ],
+            "more": 0
+          }
+        ]
+      }
     },
     {
       "team": "commanders",
@@ -1440,15 +1473,6 @@
   ],
   "week_ahead": {
     "games": [
-      {
-        "day": "Wed 12/9",
-        "team": "leafs",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
-        "name": "Leafs",
-        "opp": "at Stars",
-        "time": "7:30 PM ET",
-        "tv": "Prime Video"
-      },
       {
         "day": "Thu 12/10",
         "team": "raptors",
@@ -1520,16 +1544,26 @@
         "opp": "vs. Spurs",
         "time": "7:30 PM ET",
         "tv": ""
+      },
+      {
+        "day": "Thu 12/17",
+        "team": "leafs",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
+        "name": "Leafs",
+        "opp": "at Devils",
+        "time": "7:30 PM ET",
+        "tv": "TSN"
       }
     ],
     "note": ""
   },
   "morning_brief": {
     "article": {
-      "title": "Maple Leafs Place McKenna on Injured Reserve",
+      "title": "Maple Leafs Lose 3-0 to Stars",
       "paragraphs": [
-        "The Leafs head to Dallas tonight with Gavin McKenna on injured reserve and Morgan Rielly's progress worth watching after Hiller noted improvement from William Nylander. Sergei Bobrovsky is projected to face Jake Oettinger at 7:30 p.m. ET on Prime Video. Toronto enters at 11-15, 12th in the Eastern Conference, while Ekman-Larsson is day to day with an upper-body injury.",
-        "The Jays are looking ahead to their March 25 regular-season opener at Yankee Stadium, with international spending uncertainty tied to the lockout. The Raptors visit Milwaukee Thursday at 8 p.m. after Scottie Barnes matched Toronto's single-game scoring record with 54 points; Kawhi Leonard continues his frustrating knee recovery. The Commanders host Houston Sunday at 1 p.m. on CBS, with Jayden Daniels expected to practice this week after a favorable MRI."
+        "The Leafs came up empty in Dallas, losing 3-0 to the Stars as scoring troubles continued. Sergei Bobrovsky stopped 18 shots for Toronto, which is now 11-16 and 12th in the Eastern Conference. The Leafs return home Saturday against the Golden Knights at 7:00 PM ET on Sportsnet.",
+        "The Blue Jays signed pitcher Thomas Pannone and infielder Jacob Amaya to minor-league deals, adding depth during the offseason. Their regular-season opener is March 25 at Yankee Stadium, with first pitch scheduled for 1:35 PM ET.",
+        "The Raptors visit the Bucks tonight at 8:00 PM ET, without Barrett, Leonard and Jackson-Tavis. Toronto is 9-13 and fourth in the Atlantic Division. The Commanders, 5-6-1 and second in the NFC East, host the Texans Sunday at 1:00 PM ET on CBS. Jayden Daniels is set to participate fully in Thursday's practice."
       ]
     }
   }
