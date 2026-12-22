@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated": "2026-12-21T04:42:43.036472-05:00",
-    "date_display": "December 21, 2026",
+    "updated": "2026-12-22T04:35:34.517721-05:00",
+    "date_display": "December 22, 2026",
     "data_health": {
-      "espn_ok": 46,
+      "espn_ok": 45,
       "espn_failed": 0,
       "espn_via_mirror": 0,
       "espn_failed_urls": [],
@@ -19,16 +19,16 @@
     "leafs": {
       "full_name": "Toronto Maple Leafs",
       "league": "NHL",
-      "record": "12-19",
+      "record": "12-20",
       "detail": "16th in Eastern Conference",
       "lotl": {
         "label": "What's Going On With the Leafs",
-        "body": "The house is booing, the coach is absorbing fire, and the standings are beginning to tell an unforgiving story. <strong>Toronto's 5-1 loss to Tampa Bay on Dec. 19 extended its skid to four games, with fans chanting for Jim Hiller's dismissal</strong> - a verdict John Tavares publicly resisted even as the veteran acknowledged the club's discontent. The Leafs are 12-19, 16th in the Eastern Conference, and 21 points behind, a contender's résumé nowhere in sight. Anthony Stolarz, once one of the few bright spots, endured a rough night, prompting talk of selling high before his value fades; meanwhile, Chris Tanev remains day-to-day with a lower-body injury. That is a thin foundation for a turnaround. <strong>Washington arrives Monday at 2 p.m. ET, and the Capitals will test whether Toronto has answers or merely another explanation.</strong>",
-        "updated": "Updated December 21, 2026"
+        "body": "The Leafs have stopped merely losing and started unraveling. <strong>William Nylander's third-period benching in Monday's 3-0 loss to Washington</strong> was the clearest sign yet that coach Jim Hiller's patience has evaporated after a costly turnover - \"no more talking,\" as Hiller put it. Nylander managed only 8:19, and Toronto's attack produced nothing against Logan Thompson, extending a four-game skid and leaving the club 12-20, 16th in the Eastern Conference with 30 points. The 1-5 defeat in Tampa Bay two nights earlier now looks less like an isolated collapse than part of a broader failure to generate pushback. Nylander is the story, but the diagnosis is collective: too many mistakes, too little finish, no margin left for passengers. <strong>Tonight in Detroit, the Leafs must answer immediately - not with speeches, but with pace, discipline and a performance that proves this season still has a pulse.</strong>",
+        "updated": "Updated December 22, 2026"
       },
       "key_numbers": [
         {
-          "number": "12-19",
+          "number": "12-20",
           "label": "Season Record",
           "note": "16th in Eastern Conference"
         },
@@ -38,7 +38,7 @@
           "note": "16th in Eastern Conference"
         },
         {
-          "number": "L4",
+          "number": "L5",
           "label": "Streak",
           "note": "Current streak"
         },
@@ -49,6 +49,19 @@
         }
       ],
       "recent_results": [
+        {
+          "date": "Dec 21",
+          "result": "L",
+          "team_score": 0,
+          "opp_name": "Capitals",
+          "opp_score": 3,
+          "opp_logo": "wsh",
+          "league": "nhl",
+          "game_date": "2026-12-21",
+          "game_ts": "2026-12-21T19:00Z",
+          "game_id": "401892978",
+          "season_type": 2
+        },
         {
           "date": "Dec 19",
           "result": "L",
@@ -87,19 +100,6 @@
           "game_ts": "2026-12-16T01:00Z",
           "game_id": "401892939",
           "season_type": 2
-        },
-        {
-          "date": "Dec 13",
-          "result": "L",
-          "team_score": 3,
-          "opp_name": "Ducks",
-          "opp_score": 4,
-          "opp_logo": "ana",
-          "league": "nhl",
-          "game_date": "2026-12-13",
-          "game_ts": "2026-12-14T00:00Z",
-          "game_id": "401892924",
-          "season_type": 2
         }
       ],
       "last_game_highlights": {
@@ -115,42 +115,42 @@
         {
           "source": "ESPN",
           "source_class": "espn",
-          "headline": "Leafs fell to Lightning 5-1",
-          "dek": "The loss extended Toronto's skid to four games, leaving the 12-19 Leafs 16th in the Eastern Conference and with little margin for error. Tampa Bay controlled the night at Scotiabank Arena, while Toronto must quickly regroup before hosting Washington in Monday's matinee.",
-          "date": "Dec 19",
-          "link": "https://www.espn.com/nhl/recap?gameId=401892964"
-        },
-        {
-          "source": "The Globe and Mail",
-          "source_class": "web",
-          "headline": "Tavares supports Hiller as Maple Leaf fans chant for coach to be fired",
-          "dek": "Toronto's four-game skid and seven losses in its last eight have pushed the 12-19-6 club into a coaching crisis, with fans turning on Jim Hiller after Saturday's 5-1 defeat. Tavares' public defense gives Hiller support in the room, but the pressure will intensify if the Leafs",
-          "date": "December 20, 2026",
-          "link": "https://www.theglobeandmail.com/sports/hockey/article-tavares-supports-hiller-as-maple-leaf-fans-chant-for-coach-to-be-fired/"
+          "headline": "Leafs fell to Capitals 3-0",
+          "dek": "The loss extended Toronto's skid to five games without a win, leaving the Leafs at 12-20-6 and near the bottom of the Eastern Conference. Logan Thompson stopped all 24 shots, marking Toronto's third straight shutout against Washington.",
+          "date": "Dec 21",
+          "link": "https://www.espn.com/nhl/recap?gameId=401892978"
         },
         {
           "source": "The Athletic",
           "source_class": "athletic",
-          "headline": "Maple Leafs coach Jim Hiller 'not surprised' by 'Fire Hiller' chants from fans",
-          "dek": "Toronto has lost four straight and seven of its past eight, sinking to 12-19 and near the bottom of the Eastern Conference. The home crowd's anger now puts Hiller under sharper scrutiny, with the Leafs needing an immediate response to prevent a damaging slide from defining their",
-          "date": "December 20, 2026",
-          "link": "https://www.nytimes.com/athletic/7875986/2026/12/19/maple-leafs-coach-jim-hiller-fire-chants/"
+          "headline": "William Nylander benched for entire third period as Maple Leafs hit new low",
+          "dek": "Toronto's fifth straight loss leaves the 12-20 club 16th in the Eastern Conference, with a shutout exposing a team short on answers. Nylander's benching, after his turnover sparked Washington's opening goal, shows how little margin remains for a star-laden group sliding toward",
+          "date": "December 21, 2026",
+          "link": "https://www.nytimes.com/athletic/7882156/2026/12/21/maple-leafs-nylander-benched-hiller-capitals/"
+        },
+        {
+          "source": "The Globe and Mail",
+          "source_class": "web",
+          "headline": "William Nylander benched in Maple Leafs' loss to Capitals",
+          "dek": "The benching came during a five-game losing streak, with Toronto already sitting 16th in the Eastern Conference and searching for answers. Nylander played just 8:19 after his turnover helped set up Washington's opening goal, making coach Jim Hiller's decision a pointed response",
+          "date": "December 22, 2026",
+          "link": "https://www.theglobeandmail.com/sports/hockey/article-william-nylander-benched-in-maple-leafs-loss-to-capitals/"
         },
         {
           "source": "Daily Faceoff",
           "source_class": "web",
-          "headline": "Leafs fans chant 'fire Hiller' as team's struggles continue",
-          "dek": "Saturday's 5-1 loss to Tampa Bay was Toronto's fourth straight defeat and seventh in eight games, pushing an already frustrated fan base to demand change. At 12-19 and 16th in the Eastern Conference, the Leafs have turned a midseason slump into a mounting crisis for Jim Hiller.",
-          "date": "December 20, 2026",
-          "link": "https://www.dailyfaceoff.com/news/toronto-maple-leafs-fans-chant-fire-jim-hiller-struggle-nhl"
+          "headline": "'Willy's made a few egregious (mistakes) this year': Leafs' Hiller on benching Nylander",
+          "dek": "The benching lands as a significant accountability move for a team already stuck in a five-game skid and sitting near the bottom of the East. Nylander's 8:19 was the lowest non-injury ice-time total of his career, raising immediate questions about his role and Toronto's response",
+          "date": "December 21, 2026",
+          "link": "https://www.dailyfaceoff.com/news/william-nylander-jim-hiller-toronto-maple-leafs-benching-loss-capitals-few-egregious-mistakes-this-year"
         },
         {
           "source": "ESPN",
           "source_class": "espn",
-          "headline": "NHL Tonight: Morning hockey! Plus keys to all eight other games",
-          "dek": "Toronto enters Monday's eight-game slate at 12-19, 16th in the Eastern Conference, and looking to halt a four-game skid. Washington visits Scotiabank Arena for a 2 p.m. ET matchup, giving the Leafs an immediate test as they try to regain ground in the playoff race.",
-          "date": "December 20, 2026",
-          "link": "https://www.espn.com/nhl/story/_/id/50827932/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
+          "headline": "Leafs fell to Lightning 5-1",
+          "dek": "The loss marked Toronto's fourth straight defeat, underscoring how quickly the season has slipped away from playoff contention. At 12-20, the Leafs entered Tuesday 16th in the Eastern Conference and needing an immediate response.",
+          "date": "Dec 19",
+          "link": "https://www.espn.com/nhl/recap?gameId=401892964"
         }
       ],
       "standings": {
@@ -187,7 +187,7 @@
                 "you": false,
                 "vals": [
                   "21",
-                  "10",
+                  "11",
                   "5",
                   "47"
                 ]
@@ -259,7 +259,7 @@
                 "you": true,
                 "vals": [
                   "12",
-                  "19",
+                  "20",
                   "6",
                   "30"
                 ]
@@ -298,7 +298,7 @@
                 "seed": "A2",
                 "vals": [
                   "21",
-                  "10",
+                  "11",
                   "5",
                   "47"
                 ]
@@ -324,7 +324,7 @@
                 "seed": "M1",
                 "vals": [
                   "27",
-                  "5",
+                  "6",
                   "3",
                   "57"
                 ]
@@ -417,10 +417,10 @@
                 "seed": "",
                 "seed_style": "faint",
                 "vals": [
-                  "18",
+                  "19",
                   "15",
                   "0",
-                  "36"
+                  "38"
                 ]
               },
               {
@@ -433,8 +433,8 @@
                 "vals": [
                   "15",
                   "17",
-                  "6",
-                  "36"
+                  "7",
+                  "37"
                 ]
               },
               {
@@ -445,10 +445,10 @@
                 "seed": "",
                 "seed_style": "faint",
                 "vals": [
-                  "16",
+                  "17",
                   "17",
                   "1",
-                  "33"
+                  "35"
                 ]
               },
               {
@@ -488,7 +488,7 @@
                 "seed_style": "faint",
                 "vals": [
                   "12",
-                  "19",
+                  "20",
                   "6",
                   "30"
                 ]
@@ -528,8 +528,8 @@
       "detail": "2nd in AL East",
       "lotl": {
         "label": "What's Going On With the Jays",
-        "body": "The offseason has produced more questions than fireworks in Toronto, and the latest one lands in the minors: <strong>right-hander Jose Melo has been suspended 56 games after testing positive for Stanozolol</strong>, a penalty that will begin with the 2027 Dominican Summer League. It is not a franchise-shaking blow, but it is a needless stain on a development system that needs every promising arm it can cultivate. The more consequential conversation is the mailbag debate over payroll, free agents and the fanciful possibility of prying Elly De La Cruz from Cincinnati. Toronto finished with a final record reflected by ESPN's -2.0 points, but the standings are finished business now. Alejandro Kirk's $58 million commitment gives the lineup a sturdy anchor; the roster still needs thunder and dependable pitching. <strong>Watch the lockout, the free-agent market and the March 25 opener at Yankee Stadium - the next moves will define whether Toronto is building or merely rearranging.</strong>",
-        "updated": "Updated December 21, 2026"
+        "body": "<strong>This stretch of the calendar is where the Jays' next season gets built</strong>, and the front office is doing the talking now. The work now runs through the draft table, the trade market and the cap sheet, and the bets made over the next few weeks will shape the roster that shows up to camp. <strong>The next headline here comes from the front office, not the scoreboard.</strong> Around the MLB, the offseason transaction wire is heating up as clubs position themselves for the next competitive push. For the Toronto Blue Jays, every front-office decision this winter will be measured against the trajectory of the rebuild and the development timeline of the young core.",
+        "updated": "Updated December 22, 2026"
       },
       "key_numbers": [
         {
@@ -554,26 +554,26 @@
       },
       "the_latest": [
         {
-          "source": "Sportsnet",
-          "source_class": "sportsnet",
-          "headline": "Blue Jays minor-league pitcher Jose Melo suspended 56 games",
-          "dek": "The suspension follows a positive test for stanozolol and will begin when the 2027 Dominican Summer League season opens. Melo, 21, posted a 1.72 ERA across 31.1 innings in 2026, making the 56-game absence a setback for a promising arm's development.",
-          "date": "December 18, 2026",
-          "link": "https://www.sportsnet.ca/mlb/article/blue-jays-minor-league-pitcher-jose-melo-suspended-56-games/"
-        },
-        {
           "source": "The Athletic",
           "source_class": "athletic",
           "headline": "Toronto's payroll, free-agent options, Elly De La Cruz trade chances: Blue Jays Mailbag",
-          "dek": "Toronto's offseason questions extend beyond whether it can add a star, with payroll flexibility and the remaining free-agent market shaping every move. De La Cruz would transform the infield, but Cincinnati has not indicated he is available, and Toronto may lack the prospect",
+          "dek": "Toronto's offseason choices now center on how much payroll flexibility remains after committing significant money to the roster, including a reported deal for Jazz Chisholm. The mailbag weighs realistic free-agent upgrades against the prospect cost and fierce competition",
           "date": "December 18, 2026",
           "link": "https://www.nytimes.com/athletic/7871655/2026/12/18/blue-jays-payroll-free-agents-elly-da-la-cruz-trade-mailbag/"
+        },
+        {
+          "source": "Sportsnet",
+          "source_class": "sportsnet",
+          "headline": "Blue Jays' Guerrero Jr. makes Dominican winter league season debut",
+          "dek": "With MLB's offseason clouded by a lockout, Vladimir Guerrero Jr. returned to competitive action for Tigres del Licey, his first Dominican winter league appearance since 2020. The Blue Jays cornerstone went 0-for-1 but drew two walks and scored in an 8-2 victory over Estrellas",
+          "date": "December 21, 2026",
+          "link": "https://www.sportsnet.ca/mlb/article/blue-jays-guerrero-jr-makes-dominican-winter-league-season-debut/"
         },
         {
           "source": "ESPN",
           "source_class": "espn",
           "headline": "State of AL East: Best move, biggest need, who's on the rise and more",
-          "dek": "Toronto finished last in the AL East at 79-83, ending 19 games behind Tampa Bay and exposing the gap between its 2025 championship season and current roster. With Jazz Chisholm Jr. added but lineup reinforcement still needed, the division's offseason arms race makes Toronto's",
+          "dek": "Toronto finished last in the AL East at 79-83 in 2026, making the division's unforgiving depth the backdrop for every offseason decision. With Tampa Bay coming off an American League pennant and Toronto seeking a rebound, the Blue Jays' best move and biggest unresolved need",
           "date": "December 17, 2026",
           "link": "https://www.espn.com/mlb/story/_/id/50782972/al-east-state-yankees-blue-jays-red-sox-orioles-rays"
         },
@@ -581,17 +581,17 @@
           "source": "ESPN",
           "source_class": "espn",
           "headline": "Stock Watch: Where all 30 MLB teams stand after pre-lockout moves",
-          "dek": "Toronto has made an aggressive early push, adding Jazz Chisholm Jr., Adrian Morejon and Kaima Taira before the lockout while trying to rebound from a disappointing post-championship season. The next test is whether those headline moves address the roster's remaining pitching",
+          "dek": "Toronto pushed aggressively before the lockout, adding Adrian Morejon, Kaima Taira and Jazz Chisholm Jr. after a disappointing 2026 season. Those moves address the pitching and infield, but the club still faces offensive questions as it tries to rebound from its post-World",
           "date": "December 11, 2026",
           "link": "https://www.espn.com/mlb/story/_/id/50741502/ranking-teams-offseason-lockout-2027-projections"
         },
         {
-          "source": "MLB.com",
-          "source_class": "web",
-          "headline": "The best Minor League promos of 2026 -- one from every organization",
-          "dek": "Dunedin turned a familiar Florida nuisance into the Blue Jays organization's standout promotion, wearing jerseys emblazoned with a radar map of the local weather. The July 18 stunt became an offseason reminder that minor league creativity can turn frustrating ballpark realities",
-          "date": "December 20, 2026",
-          "link": "https://www.mlb.com/bluejays/news/best-minor-league-promos-from-every-farm-system-in-2026"
+          "source": "Sportsnet",
+          "source_class": "sportsnet",
+          "headline": "Blue Jays' Guerrero Jr. opens LIDOM chapter with Tigres del Licey",
+          "dek": "Guerrero's return to competitive action gives Toronto a timely winter glimpse of its franchise cornerstone, who had not played in nearly three months. His LIDOM debut was modest statistically, but two walks and a run in an 8-2 Licey win offered a productive first step.",
+          "date": "December 21, 2026",
+          "link": "https://www.sportsnet.ca/mlb/video/blue-jays-guerrero-jr-opens-lidom-chapter-with-tigres-del-licey/"
         }
       ],
       "standings": {
@@ -703,8 +703,8 @@
       "detail": "4th in Atlantic Division",
       "lotl": {
         "label": "What's Going On With the Raptors",
-        "body": "A two-game winning streak has given Toronto a pulse, but not permission to relax. <strong>Collin Murray-Boyles delivered the latest rescue act Sunday, scoring 20 points and supplying the go-ahead basket with 28 seconds left in a 108-106 comeback over Houston.</strong> That followed Friday's 115-112 win over Golden State, moving the Raptors to 12-16 and fourth in the Atlantic Division - still 8.5 games behind, with a minus-2.0 point differential. The cost remains steep: Scottie Barnes will miss at least a week after a knee hyperextension, though imaging showed no structural damage, while Jakob Poeltl's oblique issue bears watching. Murray-Boyles has become the compelling figure amid the wreckage, seizing minutes and responsibility when Toronto needs both. <strong>Next comes Tuesday's 7 p.m. visit to Washington, where the Raptors must prove this surge is more than emergency energy.</strong>",
-        "updated": "Updated December 21, 2026"
+        "body": "A two-game winning streak has given Toronto something it badly needed: proof it can keep the wheels on while shorthanded. <strong>The 108-106 comeback over Houston</strong> was the statement, with the Raptors erasing a 16-point deficit and Collin Murray-Boyles supplying the go-ahead basket late. His emergence has steadied a club that cannot wait for perfect health. Toronto is 12-16, fourth in the Atlantic Division and 8.5 games behind, so this is not a coronation - just a pulse. Scottie Barnes remains out with a right-knee strain, while Jakob Poeltl is questionable with a right-oblique strain; Murray-Boyles may again be asked to hold the middle together. The Warriors win before Houston made it two straight. <strong>Now comes Washington at 7 p.m. ET tonight, where Toronto must prove this weekend was a foundation, not a fluke.</strong>",
+        "updated": "Updated December 22, 2026"
       },
       "key_numbers": [
         {
@@ -783,36 +783,30 @@
         }
       ],
       "last_game_highlights": {
-        "available": true,
-        "title": "Hornets vs. Raptors - Full Highlights",
-        "subtitle": "NBA - Dec 7, 2026",
-        "result_badge": "W 117-111",
-        "result_class": "w",
-        "url": "https://www.youtube.com/watch?v=J_amaG8bg7s",
-        "game_date": "2026-12-07"
+        "available": false
       },
       "the_latest": [
         {
           "source": "ESPN",
           "source_class": "espn",
           "headline": "Raptors beat Rockets 108-106",
-          "dek": "Toronto erased a 16-point deficit to win despite missing Scottie Barnes and Kawhi Leonard, a resilience boost for a 12-16 team holding fourth in the Atlantic Division. Collin Murray-Boyles delivered 20 points and the go-ahead play late, giving the Raptors a signature home win",
+          "dek": "Toronto erased a 16-point deficit to beat Houston, extending its winning streak to two games and adding weight to a crowded Atlantic Division race. Collin Murray-Boyles delivered 20 points, eight rebounds, six assists and five blocks, including the go-ahead basket with 28",
           "date": "Dec 20",
           "link": "https://www.espn.com/nba/recap?gameId=401910150"
         },
         {
           "source": "Sportsnet",
           "source_class": "sportsnet",
-          "headline": "Murray-Boyles taking spotlight through Raptors' injuries",
-          "dek": "Toronto erased a 16-point deficit to beat Houston 108-106, even without Kawhi Leonard, Scottie Barnes and Jakob Poeltl. Murray-Boyles delivered 20 points, eight rebounds, six assists and five blocks, giving the 12-16 Raptors a timely source of production as injuries test their",
-          "date": "December 20, 2026",
-          "link": "https://www.sportsnet.ca/nba/article/murray-boyles-taking-spotlight-through-raptors-injuries/"
+          "headline": "How Murray-Boyles' emergence helped right shorthanded Raptors' ship",
+          "dek": "With Scottie Barnes sidelined and Kawhi Leonard out until at least the All-Star break, Collin Murray-Boyles has become an unexpected stabilizer for a team trying to stay above water at 12-16. His go-ahead basket capped Toronto's comeback win over Houston, extending its streak",
+          "date": "December 21, 2026",
+          "link": "https://www.sportsnet.ca/nba/video/how-murray-boyles-emergence-helped-right-shorthanded-raptors-ship/"
         },
         {
           "source": "CBS Sports",
           "source_class": "web",
           "headline": "Today's top games to watch, best bets, odds: No. 9 Indiana at No. 8 BYU in CFP, Warriors at Raptors and more",
-          "dek": "Toronto enters the matchup at 12-16 and fourth in the Atlantic, but a recent win over Golden State gives this betting slate added intrigue. The Raptors are also coming off a narrow 108-106 comeback against Houston, making form and late-game execution key factors for tonight's",
+          "dek": "Toronto enters the day at 12-16 and fourth in the Atlantic after a two-game winning streak, making its matchup a meaningful test of whether momentum can move the Raptors up the crowded East standings. The schedule also offers a chance to weigh Toronto's outlook against Golden",
           "date": "December 18, 2026",
           "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-no-9-indiana-at-no-8-byu-in-cfp-warriors-at-raptors-and-more/"
         },
@@ -820,17 +814,17 @@
           "source": "The Athletic",
           "source_class": "athletic",
           "headline": "Kawhi Leonard has arthroscopic surgery on left knee, expected to return this season",
-          "dek": "Leonard's absence extends a difficult start for Toronto, which has him for only two games while trying to stay above .500 in the Atlantic. With re-evaluation after the All-Star break, the Raptors must navigate the trade deadline and midseason stretch without their biggest",
+          "dek": "The procedure extends an already disrupted start for Toronto, with Leonard limited to two games and a return now pushed toward February or later. At 12-16 and fourth in the Atlantic, the Raptors must navigate the middle of the playoff race without knowing when their biggest",
           "date": "December 17, 2026",
           "link": "https://www.nytimes.com/athletic/7852790/2026/12/17/toronto-raptors-kawhi-leonard-surgery-knee/"
         },
         {
           "source": "ESPN",
           "source_class": "espn",
-          "headline": "Raptors beat Warriors 115-112",
-          "dek": "Toronto ended a three-game skid with Immanuel Quickley's season-high 30 points and a late RJ Barrett basket, moving to 12-16 and a two-game winning streak. The narrow finish also carries scrutiny after the NBA acknowledged a missed call in the closing seconds.",
-          "date": "Dec 18",
-          "link": "https://www.espn.com/nba/recap?gameId=401910139"
+          "headline": "Has 'Grand Theft Auto VI' affected NBA performance leaguewide?",
+          "dek": "Twenty NBA teams have scored less since Grand Theft Auto VI launched Nov. 19, raising a leaguewide question as Toronto sits 12-16 and fourth in the Atlantic. The Raptors' place in the trend matters less as proof than as a timely check on whether their offensive output has",
+          "date": "December 21, 2026",
+          "link": "https://www.espn.com/nba/story/_/id/50844983/grand-theft-auto-vi-affected-league-wide-performance"
         }
       ],
       "standings": {
@@ -862,26 +856,26 @@
                 "seed": "1"
               },
               {
+                "team": "Heat",
+                "logo": "mia",
+                "league": "nba",
+                "you": false,
+                "vals": [
+                  "20",
+                  "9",
+                  ".690"
+                ],
+                "seed": "2"
+              },
+              {
                 "team": "76ers",
                 "logo": "phi",
                 "league": "nba",
                 "you": false,
                 "vals": [
                   "19",
-                  "9",
-                  ".679"
-                ],
-                "seed": "2"
-              },
-              {
-                "team": "Heat",
-                "logo": "mia",
-                "league": "nba",
-                "you": false,
-                "vals": [
-                  "19",
-                  "9",
-                  ".679"
+                  "10",
+                  ".655"
                 ],
                 "seed": "3"
               },
@@ -910,8 +904,8 @@
                 "seed": "5"
               },
               {
-                "team": "New York",
-                "logo": "ny",
+                "team": "Magic",
+                "logo": "orl",
                 "league": "nba",
                 "you": false,
                 "vals": [
@@ -922,16 +916,28 @@
                 "seed": "6"
               },
               {
-                "team": "Magic",
-                "logo": "orl",
+                "team": "New York",
+                "logo": "ny",
                 "league": "nba",
                 "you": false,
                 "vals": [
+                  "15",
                   "14",
-                  "13",
-                  ".519"
+                  ".517"
                 ],
                 "seed": "7"
+              },
+              {
+                "team": "Cavaliers",
+                "logo": "cle",
+                "league": "nba",
+                "you": false,
+                "vals": [
+                  "13",
+                  "17",
+                  ".433"
+                ],
+                "seed": "8"
               },
               {
                 "team": "Raptors",
@@ -943,7 +949,7 @@
                   "16",
                   ".429"
                 ],
-                "seed": "8"
+                "seed": "9"
               },
               {
                 "team": "Bulls",
@@ -952,20 +958,8 @@
                 "you": false,
                 "vals": [
                   "12",
-                  "16",
-                  ".429"
-                ],
-                "seed": "9"
-              },
-              {
-                "team": "Pacers",
-                "logo": "ind",
-                "league": "nba",
-                "you": false,
-                "vals": [
-                  "12",
-                  "16",
-                  ".429"
+                  "17",
+                  ".414"
                 ],
                 "seed": "10"
               }
@@ -979,24 +973,24 @@
             "bracket": true,
             "rows": [
               {
-                "matchup": "(1) Celtics vs. (2) 76ers",
+                "matchup": "(1) Celtics vs. (2) Heat",
                 "series": "Sat Apr 18",
                 "you": false
               },
               {
-                "matchup": "(3) Heat vs. (4) Hawks",
+                "matchup": "(3) 76ers vs. (4) Hawks",
                 "series": "Sat Apr 18",
                 "you": false
               },
               {
-                "matchup": "(5) Pistons vs. (6) New York",
+                "matchup": "(5) Pistons vs. (6) Magic",
                 "series": "Sat Apr 18",
                 "you": false
               },
               {
-                "matchup": "(7) Magic vs. (8) Raptors",
+                "matchup": "(7) New York vs. (8) Cavaliers",
                 "series": "Sat Apr 18",
-                "you": true
+                "you": false
               }
             ]
           }
@@ -1033,8 +1027,8 @@
       "detail": "2nd in NFC East",
       "lotl": {
         "label": "What's Going On With the Commanders",
-        "body": "A season that still had a pulse now has Washington gasping for air. <strong>The Commanders' 22-21 collapse against Atlanta</strong> was not merely a loss; it was a self-inflicted playoff wound, surrendering an 80-yard touchdown drive and two-point conversion with 25 seconds left. Jayden Daniels, who threw two touchdowns but was intercepted twice, offered the only honest verdict: \"We got what we deserved.\" At 6-7-1, Washington remains second in the NFC East, but now trails by two games and carries a one-game skid into the final stretch. The margin for error has vanished. Dan Quinn's defense failed the defining moment, and Daniels' late turnovers only deepened the indictment. <strong>Saturday night at Minnesota is now a must-have test</strong> - a loss could turn a faint playoff chase into a postmortem, while a victory would at least keep Washington's battered hopes breathing.",
-        "updated": "Updated December 21, 2026"
+        "body": "The season is not slipping away so much as being set on fire in the final minute. <strong>Washington blew a seven-point lead against Atlanta, surrendering a 29-yard touchdown and the winning two-point conversion in the final 30 seconds of a 22-21 loss.</strong> That collapse dropped the Commanders to 6-7-1, left them second in the NFC East and two games behind first place, with the playoff chase now demanding far more than moral victories. The damage spread Monday: kicker Drew Stevens, who missed a 54-yard attempt Sunday, went on injured reserve, and Riley Patterson was claimed off waivers to take over. Dan Quinn can praise the offense all he wants; it produced two touchdowns against Atlanta, and the defense still melted when the game was there to be secured. <strong>Saturday night in Minnesota is now a verdict game - Washington must beat the Vikings at 8 p.m. ET to keep its faint postseason hope breathing.</strong>",
+        "updated": "Updated December 22, 2026"
       },
       "key_numbers": [
         {
@@ -1120,41 +1114,33 @@
           "source": "ESPN",
           "source_class": "espn",
           "headline": "Commanders fell to Falcons 22-21",
-          "dek": "Atlanta rallied with a late touchdown and two-point conversion, turning Washington's seven-point lead into a damaging home loss. At 6-7-1, the Commanders remain second in the NFC East but now trail the Giants by two games with the playoff race tightening.",
+          "dek": "The one-point defeat leaves Washington at 6-7-1, two games behind the Giants with three regular-season games remaining. A late Atlanta touchdown and successful two-point conversion turned a crucial division matchup into another costly missed opportunity in the playoff chase.",
           "date": "Dec 20",
           "link": "https://www.espn.com/nfl/recap?gameId=401873127"
         },
         {
+          "source": "The Athletic",
+          "source_class": "athletic",
+          "headline": "The Commanders crash and burn again - and their season is now in the ashes",
+          "dek": "Sunday's 22-21 loss to Atlanta turned a winnable playoff push into a crisis, dropping Washington to 6-7-1 and two games behind the Giants with three games left. Another late collapse also intensifies scrutiny on Dan Quinn and leaves little margin for error in the season's final",
+          "date": "December 21, 2026",
+          "link": "https://www.nytimes.com/athletic/7877551/2026/12/21/commanders-falcons-dan-quinn-future/"
+        },
+        {
           "source": "NBC Sports",
           "source_class": "web",
-          "headline": "Jayden Daniels: We got what we deserved",
-          "dek": "A 22-21 loss to Atlanta turned a crucial playoff opportunity into another damaging collapse, with Washington surrendering a late touchdown and two-point conversion. At 6-7-1 and behind the Giants in the NFC East, the Commanders now have little margin for error as missed chances",
-          "date": "December 20, 2026",
-          "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jayden-daniels-we-got-what-we-deserved"
-        },
-        {
-          "source": "CBS Sports",
-          "source_class": "web",
-          "headline": "Week 15 overreactions: Aaron Rodgers was right? Bears, Bengals aren't Super Bowl caliber team?",
-          "dek": "A late collapse against Atlanta turned a potential NFC East opportunity into a damaging 22-21 home loss, leaving Washington at 6-7-1 and firmly behind the Giants. The broader Week 15 debate now matters because the Commanders have little margin for error in the playoff chase,",
+          "headline": "Commanders put K Drew Stevens on IR, claim Riley Patterson off waivers",
+          "dek": "Drew Stevens' hamstring injury removes Washington's rookie kicker for the final three games, forcing Riley Patterson into a high-leverage role. At 6-7-1 and chasing the NFC East, the Commanders cannot afford another close-game setback as they host the Vikings in Week 16.",
           "date": "December 21, 2026",
-          "link": "https://www.cbssports.com/nfl/news/nfl-week-15-overreactions-nfc-east-commanders-giants-bengals-bears/"
-        },
-        {
-          "source": "The Sporting News",
-          "source_class": "web",
-          "headline": "NFC East standings: Giants take complete control of division race vs. Commanders",
-          "dek": "Washington must win its final three games and hope New York goes no better than 1-2 to reclaim the division, leaving little margin for error in the playoff push. With Dallas and Philadelphia out of the race, the Commanders' path now runs directly through the Giants' remaining",
-          "date": "December 20, 2026",
-          "link": "https://www.sportingnews.com/us/nfl/news/nfc-east-standings-commanders-giants-division-race/69664dffc0d66b84986afe33"
+          "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-put-k-drew-stevens-on-ir-claim-riley-patterson-off-waivers"
         },
         {
           "source": "ESPN",
           "source_class": "espn",
-          "headline": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
-          "dek": "Washington's 22-21 loss to Atlanta erased a late seven-point lead and dealt a major blow to its NFC East hopes, leaving the 6-7-1 Commanders two games behind New York. Week 15's takeaways should focus on the fourth-quarter collapse, the shrinking playoff margin and which players",
-          "date": "December 21, 2026",
-          "link": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026"
+          "headline": "Denim and Santa suits: Kelce brothers headline NFL Week 15 arrivals",
+          "dek": "The Week 15 fashion parade offers a lighter snapshot of an NFL weekend that left Washington facing a far more serious reality. At 6-7-1 and two games behind the Giants with three to play, the Commanders can no longer afford missed opportunities in their playoff push.",
+          "date": "December 22, 2026",
+          "link": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15"
         }
       ],
       "standings": {
@@ -1249,70 +1235,76 @@
     }
   },
   "featured": {
-    "team": "raptors",
-    "kicker": "Toronto Raptors - Regular Season",
-    "headline": "Murray-Boyles steps up as short-handed Raptors upset Rockets",
-    "dek": "Toronto overcame a 16-point deficit without Kawhi Leonard and Scottie Barnes, extending its winning streak to two games and strengthening its hold on fourth in the Atlantic. Murray-Boyles' 20 points, eight rebounds and six assists now give the short-handed Raptors momentum",
-    "source": "The Globe and Mail",
-    "link": "https://www.theglobeandmail.com/sports/basketball/article-murray-boyles-steps-up-as-short-handed-raptors-upset-rockets/",
-    "date": "December 21, 2026"
+    "team": "leafs",
+    "kicker": "Toronto Maple Leafs - Regular Season",
+    "headline": "Maple Leafs season hits new low with Nylander benching",
+    "dek": "Toronto's five-game skid and 1-6-2 December have pushed a struggling team into a crisis, with William Nylander's benching underscoring how little margin remains for costly mistakes. The Leafs now head to Detroit needing an immediate response, not another dispiriting chapter in a",
+    "source": "Sportsnet",
+    "link": "https://www.sportsnet.ca/nhl/article/maple-leafs-season-hits-new-low-with-nylander-benching/",
+    "date": "December 22, 2026"
   },
   "two_up": [
     {
-      "team": "commanders",
-      "kicker": "Washington Commanders - Late Regular Season / Playoff Push",
-      "headline": "After the Commanders' latest implosion, the status quo can't be OK",
-      "dek": "A 22-21 loss to Atlanta dropped Washington two games behind the Giants with three to play, turning a playoff push into an urgent test of Dan Quinn's accountability. The Commanders now need a response against Minnesota on Dec. 26, not another late collapse against an inferior",
-      "source": "The Athletic",
-      "link": "https://www.nytimes.com/athletic/7879158/2026/12/20/commanders-loss-falcons-dan-quinn/",
-      "date": "December 21, 2026"
+      "team": "raptors",
+      "kicker": "Toronto Raptors - Regular Season",
+      "headline": "Murray-Boyles steps up as short-handed Raptors upset Rockets",
+      "dek": "Toronto overturned a 16-point deficit to beat Houston 108-106, with Collin Murray-Boyles delivering the two-way spark in a game played without key contributors. The two-game winning streak offers timely momentum, but Toronto remains tested with Scottie Barnes out and Kawhi",
+      "source": "The Globe and Mail",
+      "link": "https://www.theglobeandmail.com/sports/basketball/article-murray-boyles-steps-up-as-short-handed-raptors-upset-rockets/",
+      "date": "December 22, 2026"
     },
     {
-      "team": "leafs",
-      "kicker": "Toronto Maple Leafs - Regular Season",
-      "headline": "Sunday Overreactions: Maple Leafs should sell high on Stolarz",
-      "dek": "At 12-19 and 16th in the Eastern Conference, Toronto's season has created pressure to turn short-term surprises into long-term value. Stolarz's strong play makes him a particularly difficult asset to assess, with any trade decision balancing immediate goaltending needs against",
-      "source": "Sportsnet",
-      "link": "https://www.sportsnet.ca/nhl/article/sunday-overreactions-maple-leafs-should-sell-high-on-stolarz/",
-      "date": "December 21, 2026"
+      "team": "commanders",
+      "kicker": "Washington Commanders - Late Regular Season / Playoff Push",
+      "headline": "Anatomy of a collapse: How the Commanders, once again, fell apart in crunch time",
+      "dek": "Sunday's 22-21 loss to Atlanta dropped Washington to 6-7-1 and exposed recurring late-game mistakes that have turned a playoff push into a weekly test of composure. With Minnesota next Saturday, the Commanders have little room for another fourth-quarter unraveling.",
+      "source": "The Athletic",
+      "link": "https://www.nytimes.com/athletic/7879984/2026/12/21/commanders-collapse-falcons-loss-fourth-quarter/",
+      "date": "December 22, 2026"
     }
   ],
   "extra_story": {
     "team": "jays",
     "kicker": "Toronto Blue Jays - Offseason",
-    "headline": "2026 by the numbers: The Year in Prospects",
-    "dek": "Toronto's farm system produced encouraging individual seasons but remains a work in progress, with Sean Keys emerging as its top offensive performer and Juan Sanchez taking a step back. The prospect pipeline matters even more after a difficult major-league season, as the",
+    "headline": "Blue Jays' Top 5 2Bs: Matheson's take",
+    "dek": "With the offseason quiet, franchise history supplies a useful point of conversation: Roberto Alomar leads a ranking that also features Aaron Hill, Orlando Hudson and Ernie Clement. The list connects Toronto's championship-era foundation with more recent contributions at second",
     "source": "MLB.com",
-    "link": "https://www.mlb.com/bluejays/news/mlb-pipeline-2026-by-the-numbers",
-    "date": "December 21, 2026"
+    "link": "https://www.mlb.com/bluejays/news/blue-jays-all-time-best-second-basemen",
+    "date": "December 22, 2026"
   },
   "ticker": [
     {
       "badge": "NHL",
       "badge_style": "nhl",
-      "text": "Next: Leafs vs. Capitals - Mon 12/21 2:00 PM ET"
+      "text": "Leafs fell to Capitals 3-0"
     },
     {
       "badge": "NHL",
       "badge_style": "nhl",
-      "text": "Leafs (12-19) - 16th in Eastern Conference"
+      "text": "Next: Leafs at Red Wings - Tue 12/22 7:00 PM ET"
     },
     {
       "badge": "NHL",
       "badge_style": "nhl",
-      "text": "Tavares supports Hiller as Maple Leaf fans chant for coach to be fired",
-      "published": "2026-12-20T22:46:15+00:00"
+      "text": "Leafs (12-20) - 16th in Eastern Conference"
+    },
+    {
+      "badge": "NHL",
+      "badge_style": "nhl",
+      "text": "William Nylander benched in Maple Leafs' loss to Capitals",
+      "published": "2026-12-22T00:28:09+00:00"
     },
     {
       "badge": "MLB",
       "badge_style": "mlb",
-      "text": "2026 by the numbers: The Year in Prospects",
-      "published": "2026-12-20T23:55:00+00:00"
+      "text": "Blue Jays' Guerrero Jr. opens LIDOM chapter with Tigres del Licey",
+      "published": "2026-12-22T03:55:12+00:00"
     },
     {
-      "badge": "NBA",
-      "badge_style": "nba",
-      "text": "Raptors beat Rockets 108-106"
+      "badge": "MLB",
+      "badge_style": "mlb",
+      "text": "Blue Jays' Guerrero Jr. makes Dominican winter league season debut",
+      "published": "2026-12-22T01:34:33+00:00"
     },
     {
       "badge": "NBA",
@@ -1327,13 +1319,8 @@
     {
       "badge": "NBA",
       "badge_style": "nba",
-      "text": "How Murray-Boyles has emerged as one of Raptors' top defensive options",
-      "published": "2026-12-21T06:27:02+00:00"
-    },
-    {
-      "badge": "NFL",
-      "badge_style": "nfl",
-      "text": "Commanders fell to Falcons 22-21"
+      "text": "How Murray-Boyles' emergence helped right shorthanded Raptors' ship",
+      "published": "2026-12-22T03:16:43+00:00"
     },
     {
       "badge": "NFL",
@@ -1348,80 +1335,33 @@
     {
       "badge": "NFL",
       "badge_style": "nfl",
-      "text": "Commanders' issues resurfaced in loss to the Falcons",
-      "published": "2026-12-21T02:42:37+00:00"
+      "text": "Commanders put K Drew Stevens on IR, claim Riley Patterson off waivers",
+      "published": "2026-12-21T21:53:27+00:00"
     }
   ],
   "scoreboard": [
     {
-      "team": "raptors",
-      "game_date": "2026-12-20",
-      "name": "Raptors",
-      "league": "NBA",
+      "team": "leafs",
+      "game_date": "2026-12-21",
+      "name": "Leafs",
+      "league": "NHL",
       "logo": "tor",
-      "opp_name": "Rockets",
-      "opp_logo": "hou",
-      "team_score": 108,
-      "opp_score": 106,
-      "result": "W",
-      "date": "Dec 20",
-      "preseason": false,
-      "stars": [
-        {
-          "tag": "PTS",
-          "tone": "",
-          "name": "Murray-Boyles",
-          "stat": "20 pts"
-        },
-        {
-          "tag": "REB",
-          "tone": "",
-          "name": "Barrett",
-          "stat": "9 reb"
-        },
-        {
-          "tag": "AST",
-          "tone": "",
-          "name": "Quickley",
-          "stat": "7 ast"
-        }
-      ],
-      "link": "https://www.youtube.com/watch?v=J_amaG8bg7s"
-    },
-    {
-      "team": "commanders",
-      "game_date": "2026-12-20",
-      "name": "Commanders",
-      "league": "NFL",
-      "logo": "wsh",
-      "opp_name": "Falcons",
-      "opp_logo": "atl",
-      "team_score": 21,
-      "opp_score": 22,
+      "opp_name": "Capitals",
+      "opp_logo": "wsh",
+      "team_score": 0,
+      "opp_score": 3,
       "result": "L",
-      "date": "Dec 20",
+      "date": "Dec 21",
       "preseason": false,
       "stars": [
         {
-          "tag": "PASS",
-          "tone": "",
-          "name": "Daniels",
-          "stat": "192 yds, 2 TD"
-        },
-        {
-          "tag": "RUSH",
-          "tone": "",
-          "name": "Croskey-Merritt",
-          "stat": "34 yds"
-        },
-        {
-          "tag": "REC",
-          "tone": "",
-          "name": "Diggs",
-          "stat": "74 yds"
+          "tag": "SV",
+          "tone": "save",
+          "name": "Bobrovsky",
+          "stat": "31 saves, .912"
         }
       ],
-      "link": ""
+      "link": "https://www.youtube.com/watch?v=3aOQfYlVv4M"
     }
   ],
   "at_a_glance": [
@@ -1429,10 +1369,10 @@
       "team": "leafs",
       "name": "Leafs",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
-      "record": "12-19",
+      "record": "12-20",
       "status": "16th in Eastern Conference",
       "status_class": "red",
-      "stat": "Streak: L4"
+      "stat": "Streak: L5"
     },
     {
       "team": "jays",
@@ -1466,24 +1406,11 @@
     {
       "team": "leafs",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
-      "matchup": "Leafs vs. Capitals",
-      "detail": "2:00 PM ET",
-      "channel": "",
+      "matchup": "Leafs at Red Wings",
+      "detail": "7:00 PM ET",
+      "channel": "Sportsnet",
       "off": false,
-      "preview": {
-        "duel": {
-          "label": "In goal",
-          "status": "projected",
-          "ours": {
-            "name": "Stolarz",
-            "sub": "9-7-3, 2.73 GAA"
-          },
-          "theirs": {
-            "name": "Thompson",
-            "sub": "14-10-0, 2.87 GAA"
-          }
-        }
-      }
+      "preview": {}
     },
     {
       "team": "jays",
@@ -1496,10 +1423,44 @@
     {
       "team": "raptors",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-      "matchup": "Raptors",
-      "detail": "Next: Tue 12/22 at Wizards 7:00 PM ET",
+      "matchup": "Raptors at Wizards",
+      "detail": "7:00 PM ET",
       "channel": "",
-      "off": true
+      "off": false,
+      "preview": {
+        "injuries": [
+          {
+            "status": "Out",
+            "tone": "out",
+            "players": [
+              {
+                "name": "Jackson-Davis",
+                "note": "ankle"
+              },
+              {
+                "name": "Barnes",
+                "note": "knee"
+              },
+              {
+                "name": "Leonard",
+                "note": "knee"
+              }
+            ],
+            "more": 0
+          },
+          {
+            "status": "Day-to-day",
+            "tone": "dtd",
+            "players": [
+              {
+                "name": "Poeltl",
+                "note": "oblique"
+              }
+            ],
+            "more": 0
+          }
+        ]
+      }
     },
     {
       "team": "commanders",
@@ -1512,15 +1473,6 @@
   ],
   "week_ahead": {
     "games": [
-      {
-        "day": "Mon 12/21",
-        "team": "leafs",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
-        "name": "Leafs",
-        "opp": "vs. Capitals",
-        "time": "2:00 PM ET",
-        "tv": ""
-      },
       {
         "day": "Tue 12/22",
         "team": "leafs",
@@ -1583,17 +1535,25 @@
         "opp": "vs. Pelicans",
         "time": "7:30 PM ET",
         "tv": ""
+      },
+      {
+        "day": "Tue 12/29",
+        "team": "leafs",
+        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
+        "name": "Leafs",
+        "opp": "at Ducks",
+        "time": "10:00 PM ET",
+        "tv": "Sportsnet"
       }
     ],
     "note": ""
   },
   "morning_brief": {
     "article": {
-      "title": "Raptors Beat Rockets as Murray-Boyles Leads",
+      "title": "William Nylander Benched as Leafs Lose to Capitals",
       "paragraphs": [
-        "The Raptors beat the Rockets 108-106 Sunday, with Collin Murray-Boyles scoring 20 points in a short-handed win. Barrett had nine rebounds and Quickley seven assists. Toronto visits the Wizards Tuesday at 7:00 p.m., carrying a 12-16 record.",
-        "The Leafs host the Capitals today at 2:00 p.m. Stolarz is projected to start against Thompson, after Sunday discussion about selling high on Stolarz and John Tavares supporting coach Hiller. The Leafs are 12-19, 16th in the Eastern Conference. The Blue Jays are in the offseason, with their regular-season opener set for March 25 at Yankee Stadium at 1:35 p.m. ET, while prospect talk and payroll choices lead the winter conversation.",
-        "The Commanders lost to the Falcons 22-21, despite Daniels throwing for 192 yards and two touchdowns. Washington is 6-7-1 and visits Minnesota Saturday at 8:00 p.m. ET on NFL Network. The Raptors' next stop is Washington, with tipoff at 7:00 p.m. Tuesday."
+        "The Leafs lost 3-0 to the Capitals on Monday, with William Nylander held out for the entire third period. Toronto is 12-20 and visits the Red Wings tonight at 7:00 PM ET on Sportsnet. Bobrovsky stopped 31 shots in the loss. It is another difficult spot for a team sitting 16th in the Eastern Conference.",
+        "The Jays are looking ahead to March 25, when they open the regular season at Yankee Stadium at 1:35 PM ET. Vladimir Guerrero Jr. has also made his Dominican winter league season debut. The Raptors visit the Wizards at 7:00 PM, without Jackson-Tavis, Scottie Barnes and Kawhi Leonard; Jakob Poeltl is day-to-day with an oblique issue. Toronto is 12-16, while the Commanders, at 6-7-1 and second in the NFC East, visit the Vikings Saturday at 8:00 PM ET on NFL Network."
       ]
     }
   }
