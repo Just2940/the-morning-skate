@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated": "2026-12-29T05:02:58.269765-05:00",
-    "date_display": "December 29, 2026",
+    "updated": "2026-12-30T04:54:36.384938-05:00",
+    "date_display": "December 30, 2026",
     "data_health": {
-      "espn_ok": 45,
+      "espn_ok": 46,
       "espn_failed": 0,
       "espn_via_mirror": 0,
       "espn_failed_urls": [],
@@ -19,36 +19,49 @@
     "leafs": {
       "full_name": "Toronto Maple Leafs",
       "league": "NHL",
-      "record": "12-21",
-      "detail": "16th in Eastern Conference",
+      "record": "13-21",
+      "detail": "15th in Eastern Conference",
       "lotl": {
         "label": "What's Going On With the Leafs",
-        "body": "The Leafs have reached the point where a coaching change is less a solution than a summons. <strong>The 3-2 loss to Montreal on Dec. 26 cost Jim Hiller his job</strong>, and Gerard Gallant now inherits a 12-21 club sitting 16th in the Eastern Conference, 20 games behind, with a seven-game losing streak and four straight defeats. John Chayka called the results below the organization's standard; that is the polite version. Toronto has scored only six goals across its last four listed losses, a blunt measure of a team that has stopped generating enough offense to protect its goaltenders. Gallant gets no honeymoon and no excuses - only a damaged roster, with Max Domi out for the season and Miles Wood, Marshall Rifai and William Villeneuve among those unavailable. <strong>His first test comes Tuesday at 10 p.m. ET in Anaheim, where the Leafs must show urgency before this road trip buries them.</strong>",
-        "updated": "Updated December 29, 2026"
+        "body": "<strong>The Leafs beat the Ducks 5-2</strong>, moving to 13-21 on the season. They sit 15th in eastern conference, and the standings race sharpens a little every night. Before that, the club lost to the Canadiens 2-3. There is runway left in the schedule, and the work on rotations and matchups matters as much as the scoreboard. <strong>Next up: at Kings on Wed 12/30 at 10:00 PM ET.</strong> The NHL calendar has flipped to building season - draft prep, trade talks, and the roster surgery that shapes the next contending window. For the Toronto Maple Leafs, the work runs from the draft table to the trade market, and the choices made this summer will define the next window.",
+        "updated": "Updated December 30, 2026"
       },
       "key_numbers": [
         {
-          "number": "12-21",
+          "number": "13-21",
           "label": "Season Record",
-          "note": "16th in Eastern Conference"
+          "note": "15th in Eastern Conference"
         },
         {
-          "number": "31",
+          "number": "33",
           "label": "Points",
-          "note": "16th in Eastern Conference"
+          "note": "15th in Eastern Conference"
         },
         {
-          "number": "L7",
+          "number": "W1",
           "label": "Streak",
           "note": "Current streak"
         },
         {
           "number": "20",
           "label": "Points Back",
-          "note": "16th in Eastern Conference"
+          "note": "15th in Eastern Conference"
         }
       ],
       "recent_results": [
+        {
+          "date": "Dec 29",
+          "result": "W",
+          "team_score": 5,
+          "opp_name": "Ducks",
+          "opp_score": 2,
+          "opp_logo": "ana",
+          "league": "nhl",
+          "game_date": "2026-12-29",
+          "game_ts": "2026-12-30T03:00Z",
+          "game_id": "401893029",
+          "season_type": 2
+        },
         {
           "date": "Dec 26",
           "result": "L",
@@ -87,62 +100,55 @@
           "game_ts": "2026-12-21T19:00Z",
           "game_id": "401892978",
           "season_type": 2
-        },
-        {
-          "date": "Dec 19",
-          "result": "L",
-          "team_score": 1,
-          "opp_name": "Lightning",
-          "opp_score": 5,
-          "opp_logo": "tb",
-          "league": "nhl",
-          "game_date": "2026-12-19",
-          "game_ts": "2026-12-20T00:00Z",
-          "game_id": "401892964",
-          "season_type": 2
         }
       ],
       "last_game_highlights": {
-        "available": false
+        "available": true,
+        "title": "Ducks vs. Leafs - Full Highlights",
+        "subtitle": "NHL - Dec 29, 2026",
+        "result_badge": "W 5-2",
+        "result_class": "w",
+        "url": "https://www.youtube.com/watch?v=aaoWBzOMOA4",
+        "game_date": "2026-12-29"
       },
       "the_latest": [
         {
           "source": "ESPN",
           "source_class": "espn",
-          "headline": "Leafs fell to Canadiens 3-2",
-          "dek": "The overtime loss extended Toronto's winless skid to seven games, leaving the Maple Leafs at the bottom of the Eastern Conference at 12-21-7. It was also Jim Hiller's final game behind the bench, with Gerard Gallant taking over as interim coach as the club begins a difficult",
-          "date": "Dec 26",
-          "link": "https://www.espn.com/nhl/recap?gameId=401892997"
+          "headline": "Leafs beat Ducks 5-2",
+          "dek": "The victory snapped a seven-game skid and gave interim coach Gerard Gallant a win in his debut, a needed jolt for a team sitting 15th in the Eastern Conference. Easton Cowan scored twice and William Nylander added three assists as Toronto won in regulation for the first time",
+          "date": "Dec 29",
+          "link": "https://www.espn.com/nhl/recap?gameId=401893029"
         },
         {
           "source": "The Athletic",
           "source_class": "athletic",
-          "headline": "John Chayka says Jim Hiller firing boiled down to results 'below our standard'",
-          "dek": "Toronto's 12-21-7 record, seven-game skid and 17 one-goal losses left little room for patience after just 40 games. The coaching change puts interim coach Gerard Gallant in charge of a team running out of time to reverse its season.",
+          "headline": "What went wrong for the woeful Maple Leafs, and what's next?",
+          "dek": "Toronto's collapse has already prompted a coaching change, with Gerard Gallant taking over after a seven-game skid and a season of inconsistent offense and leaky defense. A win in Gallant's debut offered a spark, but the 13-21 record and playoff-sized deficit make this an",
           "date": "December 29, 2026",
-          "link": "https://www.nytimes.com/athletic/7895061/2026/12/28/leafs-john-chayka-jim-hiller-fired-standards/"
+          "link": "https://www.nytimes.com/athletic/7896258/2026/12/29/maple-leafs-gerard-gallant-jim-hiller-nhl/"
         },
         {
           "source": "The Globe and Mail",
           "source_class": "web",
-          "headline": "Gallant takes on a formidable challenge with struggling Leafs",
-          "dek": "Gerard Gallant inherits a Toronto team at 12-21-7, last in the Eastern Conference and winless in seven straight games. His debut in Anaheim begins a seven-game road trip and offers an immediate test of whether a coaching change can halt the slide.",
-          "date": "December 28, 2026",
-          "link": "https://www.theglobeandmail.com/sports/hockey/article-leafs-hold-practice-ahead-of-interim-head-coach-gallants-arrival/"
+          "headline": "Maple Leafs beat Ducks 5-2 in Gerard Gallant's debut as coach",
+          "dek": "The victory snapped a seven-game losing streak and gave Toronto its first regulation win since Nov. 30, offering an immediate boost after the coaching change. At 13-21 and 15th in the East, the Leafs need Gallant's reset to produce more than one strong night.",
+          "date": "December 30, 2026",
+          "link": "https://www.theglobeandmail.com/sports/hockey/article-maple-leafs-beat-ducks-5-2-in-gerard-gallants-debut-as-coach/"
         },
         {
           "source": "Daily Faceoff",
           "source_class": "web",
-          "headline": "'Our record doesn't match our talent': Leafs GM John Chayka on head coaching change",
-          "dek": "Toronto enters Gerard Gallant's debut at the bottom of the Eastern Conference, carrying a seven-game winless skid and a 1-7-3 December. John Chayka's belief in the roster leaves the interim coach with immediate pressure to reverse a season that has produced only 12 wins through",
+          "headline": "Gerard Gallant gives Leafs a much-needed motivational coach",
+          "dek": "Toronto's coaching change comes with the season already in serious trouble, after Jim Hiller's 40-game tenure ended with the team near the bottom of the Eastern Conference. Gerard Gallant's strength is rallying players and restoring belief, making an immediate emotional response",
           "date": "December 29, 2026",
-          "link": "https://www.dailyfaceoff.com/news/our-record-doesnt-match-our-talent-toronto-maple-leafs-gm-general-manager-john-chayka-head-coach-change-jim-hiller-gerard-gallant"
+          "link": "https://www.dailyfaceoff.com/news/gerard-gallant-toronto-maple-leafs-head-coach-motivation-approach-jim-hiller-firing"
         },
         {
           "source": "CBS Sports",
           "source_class": "web",
           "headline": "Maple Leafs' coaching change reeks of desperation as hopes of salvaging doomed season dwindle",
-          "dek": "The interim hire arrives with Toronto at 12-21-7, last in the Eastern Conference and riding a seven-game winless skid, leaving Gerard Gallant little room to manufacture a turnaround. With the playoffs increasingly distant, his arrival also puts management's roster decisions and",
+          "dek": "Gerard Gallant's debut stopped a seven-game skid, but one win does little to change the reality of a 12-21-7 team buried in the Eastern Conference. The interim hire now raises harder questions about roster direction, player futures and whether Toronto's front office is",
           "date": "December 28, 2026",
           "link": "https://www.cbssports.com/nhl/news/maple-leafs-coaching-change-reeks-of-desperation/"
         }
@@ -168,10 +174,10 @@
                 "league": "nhl",
                 "you": false,
                 "vals": [
-                  "23",
+                  "24",
                   "11",
                   "5",
-                  "51"
+                  "53"
                 ]
               },
               {
@@ -193,7 +199,7 @@
                 "you": false,
                 "vals": [
                   "20",
-                  "12",
+                  "13",
                   "8",
                   "48"
                 ]
@@ -206,8 +212,8 @@
                 "vals": [
                   "20",
                   "14",
-                  "5",
-                  "45"
+                  "6",
+                  "46"
                 ]
               },
               {
@@ -241,7 +247,7 @@
                 "you": false,
                 "vals": [
                   "15",
-                  "19",
+                  "20",
                   "5",
                   "35"
                 ]
@@ -252,10 +258,10 @@
                 "league": "nhl",
                 "you": true,
                 "vals": [
-                  "12",
+                  "13",
                   "21",
                   "7",
-                  "31"
+                  "33"
                 ]
               }
             ]
@@ -278,10 +284,10 @@
                 "you": false,
                 "seed": "A1",
                 "vals": [
-                  "23",
+                  "24",
                   "11",
                   "5",
-                  "51"
+                  "53"
                 ]
               },
               {
@@ -305,7 +311,7 @@
                 "seed": "A3",
                 "vals": [
                   "20",
-                  "12",
+                  "13",
                   "8",
                   "48"
                 ]
@@ -317,10 +323,10 @@
                 "you": false,
                 "seed": "M1",
                 "vals": [
-                  "29",
+                  "30",
                   "6",
                   "3",
-                  "61"
+                  "63"
                 ]
               },
               {
@@ -331,7 +337,7 @@
                 "seed": "M2",
                 "vals": [
                   "27",
-                  "13",
+                  "14",
                   "0",
                   "54"
                 ]
@@ -358,8 +364,8 @@
                 "vals": [
                   "20",
                   "14",
-                  "5",
-                  "45"
+                  "6",
+                  "46"
                 ]
               },
               {
@@ -376,6 +382,20 @@
                 ]
               },
               {
+                "team": "NY Rangers",
+                "logo": "nyr",
+                "league": "nhl",
+                "you": false,
+                "seed": "",
+                "seed_style": "faint",
+                "vals": [
+                  "21",
+                  "16",
+                  "3",
+                  "45"
+                ]
+              },
+              {
                 "team": "Bruins",
                 "logo": "bos",
                 "league": "nhl",
@@ -386,20 +406,6 @@
                   "21",
                   "17",
                   "1",
-                  "43"
-                ]
-              },
-              {
-                "team": "NY Rangers",
-                "logo": "nyr",
-                "league": "nhl",
-                "you": false,
-                "seed": "",
-                "seed_style": "faint",
-                "vals": [
-                  "20",
-                  "16",
-                  "3",
                   "43"
                 ]
               },
@@ -425,10 +431,10 @@
                 "seed": "",
                 "seed_style": "faint",
                 "vals": [
-                  "18",
+                  "19",
                   "18",
                   "2",
-                  "38"
+                  "40"
                 ]
               },
               {
@@ -440,7 +446,7 @@
                 "seed_style": "faint",
                 "vals": [
                   "15",
-                  "18",
+                  "19",
                   "7",
                   "37"
                 ]
@@ -454,9 +460,23 @@
                 "seed_style": "faint",
                 "vals": [
                   "15",
-                  "19",
+                  "20",
                   "5",
                   "35"
+                ]
+              },
+              {
+                "team": "Leafs",
+                "logo": "tor",
+                "league": "nhl",
+                "you": true,
+                "seed": "",
+                "seed_style": "faint",
+                "vals": [
+                  "13",
+                  "21",
+                  "7",
+                  "33"
                 ]
               },
               {
@@ -468,23 +488,9 @@
                 "seed_style": "faint",
                 "vals": [
                   "15",
-                  "20",
+                  "21",
                   "3",
                   "33"
-                ]
-              },
-              {
-                "team": "Leafs",
-                "logo": "tor",
-                "league": "nhl",
-                "you": true,
-                "seed": "",
-                "seed_style": "faint",
-                "vals": [
-                  "12",
-                  "21",
-                  "7",
-                  "31"
                 ]
               }
             ]
@@ -522,8 +528,8 @@
       "detail": "2nd in AL East",
       "lotl": {
         "label": "What's Going On With the Jays",
-        "body": "Toronto's offseason has arrived with a blunt assignment: fix an offense that still looks too dependent on Vladimir Guerrero Jr. The clearest recent signal came from the Dominican Republic, where <strong>Guerrero lined a double to left field for Tigres del Licey</strong> - a small winter-baseball note, but a meaningful one for a club counting on its star to reset the tone. Toronto's final record was -2.0, and that ugly endpoint leaves no room for cosmetic roster work. The reported minor-league signing of Rodolfo Castro adds depth, while Nolan Perry's recognition as the organization's breakout prospect offers a glimpse of help not far away. The real need is more severe: right-handed outfield punch, bullpen reinforcement and dependable rotation innings. <strong>Watch the market, then watch March 25 at Yankee Stadium - the opener will reveal whether Toronto built a sturdier club or merely rearranged the furniture.</strong>",
-        "updated": "Updated December 29, 2026"
+        "body": "The offseason has a pulse now - and it is coming from the Dominican Republic, not a Toronto clubhouse. <strong>Vladimir Guerrero Jr. returned to Licey's lineup and drilled a 107-mph RBI double Monday</strong>, a welcome jolt after missing the previous game with a virus and the clearest reminder that the Blue Jays' biggest roster question remains tied to their biggest bat. Toronto's season is over at -2.0 points, so there is no standings drama to disguise the work ahead. The roster needs sharper definition, particularly in the outfield and behind the rotation, while the club's wave of young talent begins to demand attention: 20 prospects across baseball are slated for professional debuts in 2027, and Toronto's breakout candidate will be watched closely. <strong>With camp and the March 25 opener at Yankee Stadium approaching, watch whether the Jays add proven help or ask Guerrero and the kids to carry the renovation.</strong>",
+        "updated": "Updated December 30, 2026"
       },
       "key_numbers": [
         {
@@ -548,44 +554,36 @@
       },
       "the_latest": [
         {
+          "source": "MLB.com",
+          "source_class": "web",
+          "headline": "Here are the breakout prospects of the year -- one for each team",
+          "dek": "Brett Bateman's emergence gives Toronto a meaningful development win heading into an offseason of uncertainty in center field. His ability to sustain a strong debut could shape the Blue Jays' outfield plans and provide needed help after a 79-83 season.",
+          "date": "December 27, 2026",
+          "link": "https://www.mlb.com/bluejays/news/one-breakout-prospect-from-each-mlb-club-2026"
+        },
+        {
           "source": "Sportsnet",
           "source_class": "sportsnet",
           "headline": "Blue Jays' Guerrero Jr. lines double to left field in Dominican league",
-          "dek": "Guerrero Jr. is using LIDOM to stay in competitive at-bats during MLB's lockout after a difficult 2026 season, making every productive swing worth watching. The double also marked his return to the lineup after a stomach virus briefly sidelined him from Licey's playoff opener.",
+          "dek": "Guerrero's return to Licey comes as he seeks productive at-bats after a difficult 2026 season with Toronto. His RBI double helped open the scoring in the Dominican Winter League playoffs, offering the Blue Jays an encouraging offseason glimpse of his swing.",
           "date": "December 28, 2026",
           "link": "https://www.sportsnet.ca/video/blue-jays-guerrero-jr-lines-double-to-left-field-in-dominican-league/"
-        },
-        {
-          "source": "MLB.com",
-          "source_class": "web",
-          "headline": "Best gift each team has ever received",
-          "dek": "Toronto's greatest gift may be Roberto Alomar and Joe Carter, acquired from San Diego in the deal that helped shape the franchise's first championship core. Carter became the defining figure, delivering the 1993 World Series with his walk-off home run and cementing the trade's",
-          "date": "December 25, 2026",
-          "link": "https://www.mlb.com/bluejays/news/best-gift-for-every-mlb-team"
-        },
-        {
-          "source": "Sportsnet",
-          "source_class": "sportsnet",
-          "headline": "Blue Jays prospect JoJo Parker looking to build on strong first pro season",
-          "dek": "Parker's 2026 debut gave Toronto a compelling reason to track his development after he posted 13 home runs, 28 stolen bases and an .860 OPS across two levels. Ranked No. 24 by MLB Pipeline, the 19-year-old shortstop is a cornerstone of a farm system seeking impact talent, though",
-          "date": "December 24, 2026",
-          "link": "https://www.sportsnet.ca/mlb/article/blue-jays-prospect-jojo-parker-looking-to-build-on-strong-first-pro-season/"
-        },
-        {
-          "source": "The Athletic",
-          "source_class": "athletic",
-          "headline": "Kaima Taira's decision, 2027 ceiling, Anthony Santander's next steps: Blue Jays mailbag",
-          "dek": "Toronto's rebound hinges on whether Kaima Taira can stabilize a rotation that endured major injuries and whether Anthony Santander finally delivers after appearing in just 54 games across two seasons. With the lockout threatening to shorten 2027, the answers will shape how high",
-          "date": "December 23, 2026",
-          "link": "https://www.nytimes.com/athletic/7884672/2026/12/23/kaima-tairas-decision-2027-ceiling-anthony-santanders-next-steps-blue-jays-mailbag/"
         },
         {
           "source": "ESPN",
           "source_class": "espn",
           "headline": "2027 MLB predictions: One stat to make or break every AL team",
-          "dek": "Toronto's offense scored 150 fewer runs in 2026 than the year before, tumbling from fourth in the majors to last. A rebound from George Springer, Vladimir Guerrero Jr. and the catching group could determine whether the Blue Jays rejoin the American League race in 2027.",
+          "dek": "Toronto's 2027 outlook hinges on whether its offense can rebound after ranking last in MLB with 648 runs and 152 home runs in 2026. Vladimir Guerrero Jr.'s power restoration could be the clearest indicator of whether an expensive pitching foundation translates into an American",
           "date": "December 28, 2026",
           "link": "https://www.espn.com/mlb/story/_/id/50867814/american-league-2027-stat-make-break"
+        },
+        {
+          "source": "ESPN",
+          "source_class": "espn",
+          "headline": "State of AL East: Best move, biggest need, who's on the rise and more",
+          "dek": "Toronto's first-to-last fall in 2026 makes this offseason a referendum on whether targeted additions can restore a contender or merely patch a flawed roster. With Vladimir Guerrero Jr. coming off a down year and rotation depth, outfield production and bullpen roles still",
+          "date": "December 17, 2026",
+          "link": "https://www.espn.com/mlb/story/_/id/50782972/al-east-state-yankees-blue-jays-red-sox-orioles-rays"
         }
       ],
       "standings": {
@@ -698,7 +696,7 @@
       "lotl": {
         "label": "What's Going On With the Raptors",
         "body": "<strong>The Raptors beat the Pelicans 108-95</strong>, moving to 13-19 on the season. They sit 4th in atlantic division, and the standings race sharpens a little every night. Before that, the club lost to the Magic 84-94. There is runway left in the schedule, and the work on rotations and matchups matters as much as the scoreboard. <strong>Next up: vs. Wizards on Wed 12/30 at 7:30 PM ET.</strong> Around the NBA, the offseason machinery is already whirring - front offices are mapping out draft boards, free-agent target lists are being quietly circulated, and cap projections are being stress-tested against every conceivable scenario. For the Toronto Raptors, the conversation centers on which direction the rebuild takes next and whether the draft lottery delivers the kind of franchise-altering talent that can accelerate the timeline.",
-        "updated": "Updated December 29, 2026"
+        "updated": "Updated December 30, 2026"
       },
       "key_numbers": [
         {
@@ -790,41 +788,41 @@
           "source": "ESPN",
           "source_class": "espn",
           "headline": "Raptors beat Pelicans 108-95",
-          "dek": "RJ Barrett's 27 points and Immanuel Quickley's 23 helped Toronto end a three-game skid, giving the Raptors a needed lift at 13-19. The win keeps them fourth in the Atlantic Division while New Orleans absorbed its eighth straight loss.",
+          "dek": "Toronto snapped a three-game losing streak, improving to 13-19 and staying fourth in the Atlantic Division. The win offered timely relief, but beating a struggling Pelicans team matters most as a reset before Washington visits Toronto tonight.",
           "date": "Dec 28",
           "link": "https://www.espn.com/nba/recap?gameId=401910207"
         },
         {
           "source": "Sportsnet",
           "source_class": "sportsnet",
-          "headline": "Raptors snap skid, but shooting concerns still loom large",
-          "dek": "Toronto ended a three-game slide with a 108-95 win over New Orleans, leaning on a dominant third quarter and 60 points in the paint. The 10-for-36 performance from three and 14-for-25 night at the line show why offensive consistency remains a concern at 13-19.",
+          "headline": "Raptors' Scottie Barnes third in Eastern Conference all-star fan voting",
+          "dek": "Barnes' 832,018 votes place him ahead of established Eastern Conference names such as Jalen Brunson and LeBron James, reflecting his breakout season's growing profile. The fan tally is an early signal rather than a lock, since players and media each account for 25 percent of the",
           "date": "December 29, 2026",
-          "link": "https://www.sportsnet.ca/nba/article/raptors-snap-skid-but-shooting-concerns-still-loom-large/"
-        },
-        {
-          "source": "The Athletic",
-          "source_class": "athletic",
-          "headline": "Kyshawn George, Will Riley show they could help Team Canada in win over Raptors",
-          "dek": "Toronto's 13-19 record leaves little margin for another divisional stumble, especially with Washington arriving after a 109-102 win on Dec. 23. George's 23-point performance and Riley's contribution give Team Canada another reason to monitor the Wizards' young prospects.",
-          "date": "December 23, 2026",
-          "link": "https://www.nytimes.com/athletic/7885332/2026/12/23/kyshawn-george-will-riley-show-they-could-help-team-canada-toronto-raptors/"
+          "link": "https://www.sportsnet.ca/nba/article/raptors-scottie-barnes-third-in-eastern-conference-all-star-fan-voting/"
         },
         {
           "source": "ESPN",
           "source_class": "espn",
-          "headline": "Raptors fell to Magic 94-84",
-          "dek": "Toronto's 94-84 loss in Orlando exposed another difficult offensive night, with the Raptors converting just four of 31 three-point attempts. At 13-19 and fourth in the Atlantic, the defeat kept Toronto's margin for error narrow as it tries to stay in the playoff conversation.",
-          "date": "Dec 26",
-          "link": "https://www.espn.com/nba/recap?gameId=401910191"
+          "headline": "Victor Wembanyama, Giannis Antetokounmpo lead All-Star vote",
+          "dek": "Scottie Barnes is Toronto's strongest connection to the early All-Star returns, ranking third in the Eastern Conference with 832,018 votes. His candidacy gives the 13-19 Raptors a meaningful individual storyline as they try to build on Monday's win and climb from fourth in the",
+          "date": "December 29, 2026",
+          "link": "https://www.espn.com/nba/story/_/id/50913113/victor-wembanyama-giannis-antetokounmpo-lead-all-star-vote"
         },
         {
           "source": "Sportsnet",
           "source_class": "sportsnet",
-          "headline": "Raptors' Scottie Barnes out at least one more week with knee injury",
-          "dek": "Barnes has resumed on-court work but will miss at least four more games, extending Toronto's absence-driven test through the first week of January. The 13-19 Raptors are 3-8 without their leading scorer and cannot afford further slippage in the Atlantic Division race.",
-          "date": "December 28, 2026",
-          "link": "https://www.sportsnet.ca/nba/article/raptors-scottie-barnes-out-at-least-one-more-week-with-knee-injury/"
+          "headline": "Raptors' Immanuel Quickley, Nate Bittle questionable vs. Wizards",
+          "dek": "Quickley's finger sprain could remove Toronto's leading playmaker after he posted 23 points and 10 assists in Monday's win, while Bittle's shin issue further thins the frontcourt. With Scottie Barnes, Kawhi Leonard and Trayce Jackson-Davis already sidelined, the 13-19 Raptors",
+          "date": "December 29, 2026",
+          "link": "https://www.sportsnet.ca/nba/article/raptors-immanuel-quickley-nate-bittle-questionable-vs-wizards/"
+        },
+        {
+          "source": "The Globe and Mail",
+          "source_class": "web",
+          "headline": "Barrett scores 27 points as Raptors win 108-95",
+          "dek": "The victory snapped Toronto's three-game losing streak and kept the Raptors within striking distance in the Atlantic Division at 13-19. Barrett's scoring paced a balanced effort, with Immanuel Quickley adding 23 points and 10 assists while Jakob Poeltl and Collin Murray-Boyles",
+          "date": "December 29, 2026",
+          "link": "https://www.theglobeandmail.com/sports/basketball/article-barrett-scores-27-points-as-raptors-win-108-95/"
         }
       ],
       "standings": {
@@ -861,9 +859,9 @@
                 "league": "nba",
                 "you": false,
                 "vals": [
-                  "21",
+                  "22",
                   "11",
-                  ".656"
+                  ".667"
                 ],
                 "seed": "2"
               },
@@ -874,8 +872,8 @@
                 "you": false,
                 "vals": [
                   "20",
-                  "12",
-                  ".625"
+                  "13",
+                  ".606"
                 ],
                 "seed": "3"
               },
@@ -897,9 +895,9 @@
                 "league": "nba",
                 "you": false,
                 "vals": [
-                  "18",
+                  "19",
                   "13",
-                  ".581"
+                  ".594"
                 ],
                 "seed": "5"
               },
@@ -910,8 +908,8 @@
                 "you": false,
                 "vals": [
                   "17",
-                  "14",
-                  ".548"
+                  "15",
+                  ".531"
                 ],
                 "seed": "6"
               },
@@ -945,21 +943,21 @@
                 "league": "nba",
                 "you": false,
                 "vals": [
-                  "14",
+                  "15",
                   "18",
-                  ".438"
+                  ".455"
                 ],
                 "seed": "9"
               },
               {
-                "team": "Bulls",
-                "logo": "chi",
+                "team": "Hornets",
+                "logo": "cha",
                 "league": "nba",
                 "you": false,
                 "vals": [
-                  "13",
+                  "14",
                   "18",
-                  ".419"
+                  ".438"
                 ],
                 "seed": "10"
               },
@@ -973,7 +971,7 @@
                   "19",
                   ".406"
                 ],
-                "seed": "12"
+                "seed": "11"
               }
             ]
           },
@@ -1039,8 +1037,8 @@
       "detail": "2nd in NFC East",
       "lotl": {
         "label": "What's Going On With the Commanders",
-        "body": "The playoff door is still open, but Washington needs a battering ram. The Commanders' 17-10 victory over Minnesota kept the season breathing, lifting them to 7-7-1 and second in the NFC East, one game behind the Giants. The urgency sharpened Monday night when New York lost in Detroit - a useful break, not a rescue. <strong>Washington added veteran receiver Jauan Jennings to its practice squad as the receiving corps limps toward the finish</strong>; with Terry McLaurin and Dyami Brown on injured reserve, Jennings' blocking and experience could matter before he ever catches a pass. The mathematics are brutal: lose Saturday at Jacksonville while the Giants beat Dallas, and Washington is eliminated. A win keeps the division chase alive and sets up a final swing against Dallas. <strong>Saturday's 4:30 p.m. NBC kickoff is not merely the next game - it is Washington's last chance to control its own pulse.</strong>",
-        "updated": "Updated December 29, 2026"
+        "body": "The Vikings win kept Washington's pulse strong, but the margin for error is now a razor blade. <strong>Stefon Diggs was a non-participant Tuesday with an illness</strong>, a troubling wrinkle for an offense that cannot afford to lose its leading receiver before the defining stretch. The Commanders are 7-7-1, second in the NFC East, one game behind, and riding a one-game winning streak after beating Minnesota 17-10. Jayden Daniels has the right prescription: controlling their fate may be out of reach, but handling their business is not. Treylon Burks' quad injury and the loss of defensive lineman Tim Settle Jr. further thin the roster. Still, Washington has earned the right to make this uncomfortable. <strong>Saturday's 4:30 p.m. visit to Jacksonville is the next exam - win, and the playoff chase remains alive; stumble, and the runway nearly disappears.</strong>",
+        "updated": "Updated December 30, 2026"
       },
       "key_numbers": [
         {
@@ -1126,41 +1124,41 @@
           "source": "ESPN",
           "source_class": "espn",
           "headline": "Commanders beat Vikings 17-10",
-          "dek": "The comeback moved Washington to 7-7-1 and kept its NFC East title hopes alive with two regular-season games remaining. The victory also tightened the division race, making the Commanders' final stretch a direct test of their playoff staying power.",
+          "dek": "The victory kept Washington's playoff hopes alive and pulled the Commanders within one game of the Giants with two contests remaining. They now need to keep winning while hoping New York stumbles, beginning with a difficult road matchup against Jacksonville.",
           "date": "Dec 26",
           "link": "https://www.espn.com/nfl/recap?gameId=401873147"
+        },
+        {
+          "source": "NBC Sports",
+          "source_class": "web",
+          "headline": "Stefon Diggs, Treylon Burks listed as non-participants Tuesday",
+          "dek": "Washington's estimated report raises concern for a receiving corps already central to a 7-7-1 team's playoff push, though Diggs' absence was illness-related and Burks worked on the side. Their availability could shape Saturday's matchup with Jacksonville, particularly with",
+          "date": "December 29, 2026",
+          "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stefon-diggs-treylon-burks-listed-as-non-participants-tuesday"
+        },
+        {
+          "source": "Yahoo Sports",
+          "source_class": "web",
+          "headline": "Stefon Diggs, Treylon Burks listed as non-participants Tuesday",
+          "dek": "The estimated report flags receiver depth ahead of a Saturday matchup with Jacksonville, though Diggs' illness may be less concerning than Burks' quad issue. Washington enters the game at 7-7-1, needing clarity on both receivers as it tries to keep pace in the NFC East playoff",
+          "date": "December 30, 2026",
+          "link": "https://sports.yahoo.com/nfl/articles/stefon-diggs-treylon-burks-listed-023107898.html"
         },
         {
           "source": "CBS Sports",
           "source_class": "web",
           "headline": "Commanders to sign Jauan Jennings to practice squad amid NFC East race, per report",
-          "dek": "With Terry McLaurin and Dyami Brown on injured reserve and Treylon Burks nursing a quadriceps strain, Jennings gives Washington veteran depth for the stretch run. The Commanders are one game behind the Giants at 7-7-1 with two games left, making any contribution potentially",
+          "dek": "With four wide receivers on injured reserve and another nursing a quad strain, Washington is adding veteran depth with only two regular-season games left. Jennings could be elevated quickly as the 7-7-1 Commanders chase the Giants for the NFC East lead and a playoff berth.",
           "date": "December 28, 2026",
           "link": "https://www.cbssports.com/nfl/news/commanders-to-sign-jauan-jennings-to-practice-squad-amid-nfc-east-race/"
         },
         {
-          "source": "The Sporting News",
-          "source_class": "web",
-          "headline": "NFC playoff standings: How Lions' win over Giants impacts Bears, Commanders and more",
-          "dek": "Detroit's loss to the Lions leaves Washington one game behind New York in the NFC East with two games remaining, keeping its playoff path alive but narrow. The Commanders now need to capitalize on every remaining opportunity while tracking a Giants team still holding the",
-          "date": "December 29, 2026",
-          "link": "https://www.sportingnews.com/us/nfl/news/nfc-playoff-standings-lions-giants/13cf9e0deef1eb4d08a7216d"
-        },
-        {
-          "source": "Yahoo Sports",
-          "source_class": "web",
-          "headline": "Lions set up de facto NFC North title game vs. Bears: Winners and losers from MNF",
-          "dek": "Detroit's win kept New York from clinching and left Washington one game back in the NFC East with two weeks remaining. The Commanders' 7-7-1 record keeps the division race alive, but they likely need to capitalize on the opening created by the Giants' loss.",
-          "date": "December 29, 2026",
-          "link": "https://sports.yahoo.com/nfl/articles/lions-set-facto-nfc-north-043910034.html"
-        },
-        {
           "source": "ESPN",
           "source_class": "espn",
-          "headline": "Live tracking 2026 NFL playoff picture after Week 16: Bracket, seeds, draft order",
-          "dek": "Washington sits one game behind the Giants in the NFC East with two games left, keeping the division title within reach while a wild-card path is unavailable. The remaining schedule against Jacksonville and Dallas makes every result critical as the Commanders chase a postseason",
+          "headline": "Commanders dealing with continued uncertainty at receiver",
+          "dek": "With four receivers on injured reserve and Treylon Burks nursing a quadriceps injury, Washington's depth will be tested in a critical Saturday road game. At 7-7-1 and second in the NFC East, the Commanders need Jauan Jennings and their remaining healthy targets to keep their",
           "date": "December 29, 2026",
-          "link": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
+          "link": "https://www.espn.com/video/clip/_/id/50913951/commanders-dealing-continued-uncertainty-receiver"
         }
       ],
       "standings": {
@@ -1255,70 +1253,70 @@
     }
   },
   "featured": {
-    "team": "raptors",
-    "kicker": "Toronto Raptors - Regular Season",
-    "headline": "Barrett scores 27 points as Raptors win 108-95",
-    "dek": "Toronto ended a three-game skid with a decisive third quarter, pulling back to 13-19 while holding fourth place in the Atlantic Division. The win provides needed momentum before Wednesday's matchup with Washington, with Jakob Poeltl and Collin Murray-Boyles also making",
-    "source": "The Globe and Mail",
-    "link": "https://www.theglobeandmail.com/sports/basketball/article-barrett-scores-27-points-as-raptors-win-108-95/",
-    "date": "December 29, 2026"
+    "team": "leafs",
+    "kicker": "Toronto Maple Leafs - Regular Season",
+    "headline": "'That's what we needed': Maple Leafs soar in Gerard Gallant's debut",
+    "dek": "Toronto ended a seven-game losing streak with a 5-2 win over Anaheim, giving Gerard Gallant an immediate lift in his first game behind the bench. At 13-21 and 15th in the East, the Leafs now face the Kings on Wednesday with little margin for another flat performance.",
+    "source": "Sportsnet",
+    "link": "https://www.sportsnet.ca/nhl/article/thats-what-we-needed-maple-leafs-soar-in-gerard-gallants-debut/",
+    "date": "December 30, 2026"
   },
   "two_up": [
     {
-      "team": "commanders",
-      "kicker": "Washington Commanders - Late Regular Season / Playoff Push",
-      "headline": "Commanders to sign veteran WR Jauan Jennings to practice squad: Source",
-      "dek": "With Terry McLaurin and Dyami Brown on injured reserve and Treylon Burks nursing a quadriceps strain, Jennings gives Washington an experienced option to develop quickly. The 7-7-1 Commanders remain in the NFC East race and visit Jacksonville Saturday, making receiver depth",
-      "source": "The Athletic",
-      "link": "https://www.nytimes.com/athletic/7894680/2026/12/28/commanders-jauan-jennings-practice-squad/",
-      "date": "December 29, 2026"
+      "team": "raptors",
+      "kicker": "Toronto Raptors - Regular Season",
+      "headline": "With aspects of their offence missing, defence carries the day for Raptors",
+      "dek": "Toronto snapped a three-game skid Monday by holding New Orleans to 95 points, limiting Zion Williamson and controlling the glass despite uneven perimeter shooting. That defensive formula will be tested again Wednesday against Washington, with a 13-19 record leaving little room",
+      "source": "The Globe and Mail",
+      "link": "https://www.theglobeandmail.com/sports/basketball/article-with-aspects-of-their-offence-missing-defence-carries-the-day-for/",
+      "date": "December 30, 2026"
     },
     {
-      "team": "jays",
-      "kicker": "Toronto Blue Jays - Offseason",
-      "headline": "Here are the breakout prospects of the year -- one for each team",
-      "dek": "Nolan Perry's jump from an unranked arm to Toronto's No. 2 prospect followed a 2.50 ERA and 117 strikeouts across three levels in 2026. After missing 2025 following Tommy John surgery, the 12th-round pick now looks like one of the system's clearest candidates to reach the majors",
-      "source": "MLB.com",
-      "link": "https://www.mlb.com/bluejays/news/one-breakout-prospect-from-each-mlb-club-2026",
-      "date": "December 29, 2026"
+      "team": "commanders",
+      "kicker": "Washington Commanders - Late Regular Season / Playoff Push",
+      "headline": "Washington Commanders 2026 NFL Playoff Simulator",
+      "dek": "Washington trails the Giants by one game but owns the head-to-head tiebreaker, keeping the NFC East within reach with two games remaining. The simulator maps the narrow path forward: beat Jacksonville and Dallas, while needing New York to drop at least one contest to stay alive.",
+      "source": "The Athletic",
+      "link": "https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/washington-commanders-season-projections/",
+      "date": "December 30, 2026"
     }
   ],
   "extra_story": {
-    "team": "leafs",
-    "kicker": "Toronto Maple Leafs - Regular Season",
-    "headline": "Why Gerard Gallant and Maple Leafs are a match",
-    "dek": "After a seven-game losing streak and a 12-21 start, Toronto replaced Jim Hiller with Gerard Gallant to jolt a team stuck at the bottom of the East. Gallant's first test comes Tuesday in Anaheim, where the Ducks await the beginning of an urgent turnaround.",
-    "source": "Sportsnet",
-    "link": "https://www.sportsnet.ca/nhl/article/why-gerard-gallant-and-maple-leafs-are-a-match/",
-    "date": "December 29, 2026"
+    "team": "jays",
+    "kicker": "Toronto Blue Jays - Offseason",
+    "headline": "20 exciting prospects set for professional debuts in 2027",
+    "dek": "Blue Jays left-hander Cole Carlon is among the 20 prospects expected to make his first professional appearance in 2027, putting an early spotlight on Toronto's newest wave of pitching talent. His debut will offer the first meaningful read on a recent draft investment as the",
+    "source": "MLB.com",
+    "link": "https://www.mlb.com/bluejays/news/top-prospects-set-for-minor-league-debuts-in-2027",
+    "date": "December 30, 2026"
   },
   "ticker": [
     {
       "badge": "NHL",
       "badge_style": "nhl",
-      "text": "Next: Leafs at Ducks - Tue 12/29 10:00 PM ET"
+      "text": "Leafs beat Ducks 5-2"
     },
     {
       "badge": "NHL",
       "badge_style": "nhl",
-      "text": "Leafs (12-21) - 16th in Eastern Conference"
+      "text": "Next: Leafs at Kings - Wed 12/30 10:00 PM ET"
     },
     {
       "badge": "NHL",
       "badge_style": "nhl",
-      "text": "Why Gerard Gallant and Maple Leafs are a match",
-      "published": "2026-12-29T01:47:39+00:00"
+      "text": "Leafs (13-21) - 15th in Eastern Conference"
+    },
+    {
+      "badge": "NHL",
+      "badge_style": "nhl",
+      "text": "'That's what we needed': Maple Leafs soar in Gerard Gallant's debut",
+      "published": "2026-12-30T08:08:46+00:00"
     },
     {
       "badge": "MLB",
       "badge_style": "mlb",
-      "text": "Blue Jays' Guerrero Jr. lines double to left field in Dominican league",
-      "published": "2026-12-29T00:47:56+00:00"
-    },
-    {
-      "badge": "NBA",
-      "badge_style": "nba",
-      "text": "Raptors beat Pelicans 108-95"
+      "text": "20 exciting prospects set for professional debuts in 2027",
+      "published": "2026-12-30T05:12:00+00:00"
     },
     {
       "badge": "NBA",
@@ -1333,8 +1331,8 @@
     {
       "badge": "NBA",
       "badge_style": "nba",
-      "text": "Nuggets release DeMar DeRozan after 26-game stint",
-      "published": "2026-12-28T20:36:08+00:00"
+      "text": "Victor Wembanyama, Giannis Antetokounmpo lead All-Star vote",
+      "published": "2026-12-29T22:57:23+00:00"
     },
     {
       "badge": "NFL",
@@ -1349,45 +1347,51 @@
     {
       "badge": "NFL",
       "badge_style": "nfl",
-      "text": "Commanders to sign veteran WR Jauan Jennings to practice squad: Source",
-      "published": "2026-12-28T19:25:45+00:00"
+      "text": "Stefon Diggs, Treylon Burks listed as non-participants Tuesday",
+      "published": "2026-12-30T02:31:07+00:00"
     }
   ],
   "scoreboard": [
     {
-      "team": "raptors",
-      "game_date": "2026-12-28",
-      "name": "Raptors",
-      "league": "NBA",
+      "team": "leafs",
+      "game_date": "2026-12-29",
+      "name": "Leafs",
+      "league": "NHL",
       "logo": "tor",
-      "opp_name": "Pelicans",
-      "opp_logo": "no",
-      "team_score": 108,
-      "opp_score": 95,
+      "opp_name": "Ducks",
+      "opp_logo": "ana",
+      "team_score": 5,
+      "opp_score": 2,
       "result": "W",
-      "date": "Dec 28",
+      "date": "Dec 29",
       "preseason": false,
       "stars": [
         {
-          "tag": "PTS",
+          "tag": "GOAL",
           "tone": "",
-          "name": "Barrett",
-          "stat": "27 pts"
+          "name": "Cowan",
+          "stat": "2G"
         },
         {
-          "tag": "REB",
+          "tag": "GOAL",
           "tone": "",
-          "name": "Murray-Boyles",
-          "stat": "13 reb"
+          "name": "McKenna",
+          "stat": "1G, 1A"
         },
         {
-          "tag": "AST",
+          "tag": "GOAL",
           "tone": "",
-          "name": "Quickley",
-          "stat": "10 ast"
+          "name": "Duhaime",
+          "stat": "1G"
+        },
+        {
+          "tag": "SV",
+          "tone": "save",
+          "name": "Stolarz",
+          "stat": "31 saves, .939"
         }
       ],
-      "link": "https://www.youtube.com/watch?v=AvDgY7qTcOI"
+      "link": "https://www.youtube.com/watch?v=aaoWBzOMOA4"
     }
   ],
   "at_a_glance": [
@@ -1395,10 +1399,10 @@
       "team": "leafs",
       "name": "Leafs",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
-      "record": "12-21",
-      "status": "16th in Eastern Conference",
-      "status_class": "red",
-      "stat": "Streak: L7"
+      "record": "13-21",
+      "status": "15th in Eastern Conference",
+      "status_class": "green",
+      "stat": "Streak: W1"
     },
     {
       "team": "jays",
@@ -1432,7 +1436,7 @@
     {
       "team": "leafs",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
-      "matchup": "Leafs at Ducks",
+      "matchup": "Leafs at Kings",
       "detail": "10:00 PM ET",
       "channel": "Sportsnet",
       "off": false,
@@ -1441,12 +1445,12 @@
           "label": "In goal",
           "status": "projected",
           "ours": {
-            "name": "Stolarz",
-            "sub": "9-7-4, 2.74 GAA"
+            "name": "Bobrovsky",
+            "sub": "3-14-3, 3.51 GAA"
           },
           "theirs": {
-            "name": "Brossoit",
-            "sub": "5-2-1, 3.28 GAA"
+            "name": "Forsberg",
+            "sub": "6-8-2, 2.48 GAA"
           }
         }
       }
@@ -1462,10 +1466,48 @@
     {
       "team": "raptors",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-      "matchup": "Raptors",
-      "detail": "Next: Wed 12/30 vs. Wizards 7:30 PM ET",
+      "matchup": "Raptors vs. Wizards",
+      "detail": "7:30 PM ET",
       "channel": "",
-      "off": true
+      "off": false,
+      "preview": {
+        "injuries": [
+          {
+            "status": "Out",
+            "tone": "out",
+            "players": [
+              {
+                "name": "Barnes",
+                "note": "knee"
+              },
+              {
+                "name": "Jackson-Davis",
+                "note": "ankle"
+              },
+              {
+                "name": "Leonard",
+                "note": "knee"
+              }
+            ],
+            "more": 0
+          },
+          {
+            "status": "Day-to-day",
+            "tone": "dtd",
+            "players": [
+              {
+                "name": "Bittle",
+                "note": "lower leg"
+              },
+              {
+                "name": "Quickley",
+                "note": "finger"
+              }
+            ],
+            "more": 0
+          }
+        ]
+      }
     },
     {
       "team": "commanders",
@@ -1478,15 +1520,6 @@
   ],
   "week_ahead": {
     "games": [
-      {
-        "day": "Tue 12/29",
-        "team": "leafs",
-        "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
-        "name": "Leafs",
-        "opp": "at Ducks",
-        "time": "10:00 PM ET",
-        "tv": "Sportsnet"
-      },
       {
         "day": "Wed 12/30",
         "team": "raptors",
@@ -1564,10 +1597,10 @@
   },
   "morning_brief": {
     "article": {
-      "title": "Gerard Gallant Starts Leafs Visit to Ducks",
+      "title": "Cowan Leads Leafs Past Ducks 5-2",
       "paragraphs": [
-        "Gerard Gallant takes over behind the Toronto Maple Leafs bench tonight, visiting the Anaheim Ducks at 10:00 p.m. ET on Sportsnet. Anthony Stolarz is projected to start for Toronto against Laurent Brossoit. The Leafs enter at 12-21, 16th in the Eastern Conference, with Gallant arriving after the club fired Jim Hiller over results below its standard.",
-        "The Raptors stopped their skid by beating New Orleans 108-95. RJ Barrett scored 27 points, Jamal Murray-Boyles grabbed 13 rebounds and Immanuel Quickley had 10 assists. Toronto hosts Washington on Wednesday at 7:30 p.m. The Blue Jays are looking ahead to their March 25 regular-season opener at Yankee Stadium, while Vladimir Guerrero Jr. recently doubled in Dominican league play. The Commanders signed veteran receiver Jauan Jennings to their practice squad before Saturday's 4:30 p.m. visit to Jacksonville on NBC."
+        "Easton Cowan scored twice and the Leafs beat the Ducks 5-2 in Gerard Gallant's debut behind the bench. Gavin McKenna added a goal and an assist, while Anthony Stolarz made 31 saves. Toronto visits the Kings tonight at 10:00 p.m. ET on Sportsnet, with Bobrovsky and Forsberg projected in goal.",
+        "The Raptors host the Wizards at 7:30 p.m. ET, but Scottie Barnes, Jackson-Davis and Leonard are out; Bittle and Quickley are day-to-day. The Blue Jays are in the offseason, with their regular season opening at the Yankees on Thursday, March 25, at 1:35 p.m. ET. The Commanders visit the Jaguars Saturday at 4:30 p.m. ET on NBC, with Stefon Diggs and Treylon Burks listed as non-participants Tuesday."
       ]
     }
   }
